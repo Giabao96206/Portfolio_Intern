@@ -49,3 +49,11 @@ File `vercel.json` đã khai báo cấu hình build và fallback cho SPA. Commit
 Sau khi kết nối GitHub, push thay đổi lên `main` sẽ tự kích hoạt deployment mới. Không cần chạy `npm run dev` trên Vercel và không cần Docker.
 
 Lưu ý: form liên hệ hiện chưa kết nối dịch vụ gửi email; liên kết email trực tiếp vẫn sử dụng được. Ảnh đại diện và mô hình Sketchfab cần kết nối đến dịch vụ bên ngoài.
+
+## Ảnh xem trước khi chia sẻ link
+
+HTML ban đầu có Open Graph và Twitter Card: tên, mô tả portfolio và ảnh `public/social-preview.jpg` (1200 × 630). Bot lấy preview có thể đọc các thẻ này mà không cần chạy React. Preview mặc định dùng tiếng Việt; lựa chọn ngôn ngữ trên trang vẫn hoạt động độc lập.
+
+Khi build trên Vercel, URL tuyệt đối của trang và ảnh được lấy từ biến hệ thống `VERCEL_PROJECT_PRODUCTION_URL` (hoặc biến có tiền tố `VITE_`). Nếu dùng tên miền riêng hoặc hosting khác, đặt biến `SITE_URL=https://ten-mien-cua-ban` rồi build lại. Khi chưa có cấu hình tên miền, bản local dùng `http://127.0.0.1:5173`.
+
+Ứng dụng nhắn tin có thể lưu cache preview của link đã gửi trước đó; sau deployment mới, cần yêu cầu nền tảng lấy lại thông tin hoặc thử chia sẻ URL với query mới, ví dụ `?share=2`. Việc hiển thị preview còn phụ thuộc cài đặt của ứng dụng nhận link.
