@@ -2423,5 +2423,60 @@
     "vi": "Chuyển sang giao diện tối",
     "en": "Switch to dark theme",
     "ja": "ダークテーマに切り替え"
+  },
+  "Giám sát rò rỉ khóa & thông tin xác thực": {
+    "vi": "Giám sát rò rỉ khóa & thông tin xác thực",
+    "en": "Secret & credential leak monitoring",
+    "ja": "シークレット・認証情報の漏洩監視"
+  },
+  "Hệ thống phát hiện thông tin xác thực bị lộ trong thư mục, lịch sử Git và repository được cấp quyền. Dashboard tập trung giúp theo dõi lượt quét, phân loại phát hiện và quản lý tiến độ khắc phục.": {
+    "vi": "Hệ thống phát hiện thông tin xác thực bị lộ trong thư mục, lịch sử Git và repository được cấp quyền. Dashboard tập trung giúp theo dõi lượt quét, phân loại phát hiện và quản lý tiến độ khắc phục.",
+    "en": "A system that detects exposed credentials in directories, Git history and authorized repositories. A central dashboard tracks scans, organizes findings and manages remediation progress.",
+    "ja": "ディレクトリ、Git履歴、許可されたリポジトリ内の認証情報の漏洩を検出するシステム。ダッシュボードでスキャン、検出結果の分類、修復の進捗を一元管理します。"
+  },
+  "Fullstack & security integration": {
+    "vi": "Fullstack & security integration",
+    "en": "Fullstack & security integration",
+    "ja": "フルスタック・セキュリティ統合"
+  },
+  "Triển khai cục bộ trên một máy": {
+    "vi": "Triển khai cục bộ trên một máy",
+    "en": "Local single-machine deployment",
+    "ja": "単一マシンでのローカル構成"
+  },
+  "Quét thư mục, lịch sử Git cục bộ và repository HTTPS được cấp quyền; hỗ trợ lịch quét định kỳ.": {
+    "vi": "Quét thư mục, lịch sử Git cục bộ và repository HTTPS được cấp quyền; hỗ trợ lịch quét định kỳ.",
+    "en": "Scan directories, local Git history and authorized HTTPS repositories, with recurring scan schedules.",
+    "ja": "ディレクトリ、ローカルのGit履歴、許可されたHTTPSリポジトリをスキャン。定期スキャンにも対応。"
+  },
+  "Theo dõi job, worker và kết quả theo thời gian thực; lọc phát hiện và cập nhật trạng thái khắc phục.": {
+    "vi": "Theo dõi job, worker và kết quả theo thời gian thực; lọc phát hiện và cập nhật trạng thái khắc phục.",
+    "en": "Track jobs, workers and results in real time; filter findings and update remediation status.",
+    "ja": "ジョブ、ワーカー、結果をリアルタイムで確認し、検出結果の絞り込みや修復状況の更新が可能。"
+  },
+  "Che giá trị nhạy cảm, chống trùng lặp bằng HMAC và lưu lịch sử phát hiện theo từng lượt quét.": {
+    "vi": "Che giá trị nhạy cảm, chống trùng lặp bằng HMAC và lưu lịch sử phát hiện theo từng lượt quét.",
+    "en": "Mask sensitive values, deduplicate with HMAC and retain finding occurrences for each scan.",
+    "ja": "機密値をマスクし、HMACで重複を排除。スキャンごとの検出履歴を保存。"
+  },
+  "Phân quyền ADMIN/ANALYST/VIEWER, nhật ký kiểm toán và lấy mẫu hoạt động GitHub công khai.": {
+    "vi": "Phân quyền ADMIN/ANALYST/VIEWER, nhật ký kiểm toán và lấy mẫu hoạt động GitHub công khai.",
+    "en": "ADMIN/ANALYST/VIEWER roles, audit logs and sampling of public GitHub activity.",
+    "ja": "ADMIN・ANALYST・VIEWERの権限管理、監査ログ、GitHubの公開アクティビティのサンプリング。"
+  },
+  "React/Ant Design kết nối API NestJS và PostgreSQL/Prisma. Redis/BullMQ điều phối hàng đợi, worker Node.js chạy TruffleHog; Socket.IO cập nhật dashboard. Docker Compose tổ chức các dịch vụ; giao diện hỗ trợ tiếng Việt và tiếng Anh.": {
+    "vi": "React/Ant Design kết nối API NestJS và PostgreSQL/Prisma. Redis/BullMQ điều phối hàng đợi, worker Node.js chạy TruffleHog; Socket.IO cập nhật dashboard. Docker Compose tổ chức các dịch vụ; giao diện hỗ trợ tiếng Việt và tiếng Anh.",
+    "en": "React/Ant Design connects to a NestJS API and PostgreSQL/Prisma. Redis/BullMQ coordinates the queue, a Node.js worker runs TruffleHog, and Socket.IO updates the dashboard. Docker Compose manages the services; the interface supports Vietnamese and English.",
+    "ja": "React/Ant DesignがNestJS APIとPostgreSQL/Prismaに接続。Redis/BullMQがキューを管理し、Node.jsワーカーがTruffleHogを実行、Socket.IOが画面を更新します。Docker Composeでサービスを構成し、UIはベトナム語と英語に対応。"
+  },
+  "Hiện triển khai trên một máy; cụm nhiều máy thuộc lộ trình tiếp theo. Mẫu hoạt động GitHub công khai chỉ là dữ liệu quan sát, chưa phải kết luận rò rỉ. TruffleHog là thành phần mã nguồn mở theo AGPL-3.0.": {
+    "vi": "Hiện triển khai trên một máy; cụm nhiều máy thuộc lộ trình tiếp theo. Mẫu hoạt động GitHub công khai chỉ là dữ liệu quan sát, chưa phải kết luận rò rỉ. TruffleHog là thành phần mã nguồn mở theo AGPL-3.0.",
+    "en": "Currently deployed on one machine; a multi-machine cluster is on the roadmap. Public GitHub activity samples are observational data, not confirmed leaks. TruffleHog is an open-source dependency licensed under AGPL-3.0.",
+    "ja": "現在は単一マシンで稼働し、複数マシンのクラスタ構成は今後の計画です。GitHub公開アクティビティのサンプルは観測データであり、漏洩の確定を意味しません。TruffleHogはAGPL-3.0のオープンソース依存コンポーネントです。"
+  },
+  "Mã nguồn SecretWatch": {
+    "vi": "Mã nguồn SecretWatch",
+    "en": "SecretWatch source code",
+    "ja": "SecretWatchのソースコード"
   }
 }

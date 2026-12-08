@@ -54,6 +54,16 @@ export const projectCatalog: ProjectItem[] = [
     githubUrl: repo('Huevi').url, repositories: [repo('Huevi', 'Mã nguồn Huevi')], themeColor: '#f472b6',
   },
   {
+    id: 'secretwatch', title: 'SecretWatch', subtitle: 'Giám sát rò rỉ khóa & thông tin xác thực', category: 'Linux & security',
+    description: 'Hệ thống phát hiện thông tin xác thực bị lộ trong thư mục, lịch sử Git và repository được cấp quyền. Dashboard tập trung giúp theo dõi lượt quét, phân loại phát hiện và quản lý tiến độ khắc phục.',
+    role: 'Fullstack & security integration', status: 'Triển khai cục bộ trên một máy',
+    tags: ['React', 'Ant Design', 'TypeScript', 'NestJS', 'PostgreSQL', 'Prisma', 'Redis', 'BullMQ', 'TruffleHog', 'Socket.IO', 'Docker'],
+    features: ['Quét thư mục, lịch sử Git cục bộ và repository HTTPS được cấp quyền; hỗ trợ lịch quét định kỳ.', 'Theo dõi job, worker và kết quả theo thời gian thực; lọc phát hiện và cập nhật trạng thái khắc phục.', 'Che giá trị nhạy cảm, chống trùng lặp bằng HMAC và lưu lịch sử phát hiện theo từng lượt quét.', 'Phân quyền ADMIN/ANALYST/VIEWER, nhật ký kiểm toán và lấy mẫu hoạt động GitHub công khai.'],
+    architectureOverview: 'React/Ant Design kết nối API NestJS và PostgreSQL/Prisma. Redis/BullMQ điều phối hàng đợi, worker Node.js chạy TruffleHog; Socket.IO cập nhật dashboard. Docker Compose tổ chức các dịch vụ; giao diện hỗ trợ tiếng Việt và tiếng Anh.',
+    note: 'Hiện triển khai trên một máy; cụm nhiều máy thuộc lộ trình tiếp theo. Mẫu hoạt động GitHub công khai chỉ là dữ liệu quan sát, chưa phải kết luận rò rỉ. TruffleHog là thành phần mã nguồn mở theo AGPL-3.0.',
+    githubUrl: repo('Linux_SecretWatch').url, repositories: [repo('Linux_SecretWatch', 'Mã nguồn SecretWatch')], themeColor: '#2dd4bf',
+  },
+  {
     id: 'watcher', title: 'Watcher', subtitle: 'Theo dõi an ninh & tên miền giả mạo', category: 'Linux & security',
     description: 'Bản triển khai và mở rộng Watcher trên Ubuntu để theo dõi nguồn tin an ninh, báo cáo phishing và tên miền nghi giả mạo. Dashboard hỗ trợ quét theo yêu cầu và điều phối các worker.',
     role: 'Linux & system integration', status: 'Triển khai trên Ubuntu',
