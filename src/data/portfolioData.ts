@@ -1,3 +1,5 @@
+import { projectCatalog } from './projectCatalog';
+
 // Centralized Portfolio Data Configuration
 // Easily customize personal information, projects, social links, and placeholders here.
 
@@ -47,6 +49,9 @@ export interface ProjectItem {
   demoUrl?: string;
   githubUrl?: string;
   themeColor: string;
+  images?: { src: string; alt: string; width: number; height: number }[];
+  repositories?: { label: string; url: string }[];
+  note?: string;
   // Specific project extras
   ecosystemComponents?: {
     name: string;
@@ -228,113 +233,7 @@ export const portfolioData = {
     }
   ] as SkillItem[],
 
-  projects: [
-    {
-      id: "movie-discovery",
-      title: "Movie Discovery Platform",
-      subtitle: "Website Xem Phim & Khám Phá Điện Ảnh",
-      category: "Web Application / Frontend",
-      description: "Website xem phim tập trung vào trải nghiệm khám phá nội dung điện ảnh và giao diện người dùng mượt mà, trực quan với bố cục dark-mode chuẩn rạp chiếu.",
-      role: "Frontend Developer (UI/UX, Data Flow & Media Discovery)",
-      status: "Completed / Showcase Ready",
-      themeColor: "#00f0ff",
-      tags: ["React.js", "TypeScript", "Tailwind CSS", "REST API", "Responsive Design"],
-      features: [
-        "Giao diện hiện đại với phong cách cinema dark theme, tối ưu trải nghiệm duyệt phim ban đêm.",
-        "Bộ lọc tìm kiếm phim theo thể loại, độ phổ biến, năm phát hành và rating người xem.",
-        "Trang chi tiết phim với visual trailer, tóm tắt nội dung, thông tin diễn viên và danh sách đề xuất liên quan.",
-        "Trải nghiệm xem trực quan với media player responsive trên cả máy tính lẫn điện thoại."
-      ],
-      architectureOverview: "Kiến trúc ứng dụng phân tầng component rõ ràng: UI Presentation layer sử dụng React + Tailwind, Data Access layer tích hợp REST API, tối ưu hóa caching dữ liệu tìm kiếm và lazy loading poster phim.",
-      demoUrl: "https://placeholder-movie-demo.com",
-      githubUrl: "https://github.com/Giabao96206/NotFlix"
-    },
-    {
-      id: "food-delivery",
-      title: "Food Delivery & Restaurant Management System",
-      subtitle: "Hệ Thống Giao Đồ Ăn 3 Phân Hệ (ShopeeFood Ecosystem)",
-      category: "Fullstack & Multi-Platform Ecosystem",
-      description: "Hệ thống giao đồ ăn toàn diện bao gồm ba ứng dụng độc lập nhưng liên kết chặt chẽ theo thời gian thực: Phía khách hàng, Phía nhà hàng và Phía tài xế giao hàng.",
-      role: "Fullstack Architecture & Multi-App Engineering",
-      status: "Core Ecosystem Built",
-      themeColor: "#f59e0b",
-      tags: ["React.js", "Expo", "Node.js", "NestJS", "TypeScript", "WebSocket"],
-      features: [
-        "Hệ sinh thái liên kết 3 vai trò: Khách hàng đặt món, Nhà hàng nhận đơn & chế biến, Tài xế nhận đơn & định vị giao hàng.",
-        "Đồng bộ trạng thái đơn hàng thời gian thực qua cơ chế event-driven communication.",
-        "Quản lý danh mục món ăn, tồn kho, giá bán và doanh thu cho chủ quán ăn.",
-        "Thuật toán gán đơn và tính toán quãng đường tối ưu cho ứng dụng tài xế."
-      ],
-      architectureOverview: "Hệ thống backend tập trung sử dụng NestJS/Node.js đóng vai trò điều phối luồng dữ liệu trung tâm, kết nối ứng dụng Mobile (Expo) dành cho Khách hàng & Tài xế và giao diện Web Dashboard (React) dành cho Nhà hàng.",
-      ecosystemComponents: [
-        {
-          name: "Customer App (Khách Hàng)",
-          role: "Mobile App (Expo / React Native)",
-          description: "Giao diện tìm kiếm nhà hàng, duyệt thực đơn, chọn món tùy biến, giỏ hàng thông minh và theo dõi đơn hàng từng bước.",
-          tech: ["Expo", "React Native", "TypeScript", "State Management"],
-          features: ["Tìm kiếm & lọc quán theo khoảng cách", "Tùy chọn topping & ghi chú cho quán", "Theo dõi trạng thái đơn hàng trực tiếp"]
-        },
-        {
-          name: "Restaurant System (Nhà Hàng)",
-          role: "Web Dashboard (React.js / TypeScript)",
-          description: "Bảng điều khiển dành cho đối tác nhà hàng quản lý menu, nhận thông báo đơn mới tức thì, xác nhận và chuẩn bị món.",
-          tech: ["React.js", "Tailwind CSS", "WebSocket Client", "Data Visualization"],
-          features: ["Âm thanh & popup thông báo đơn hàng mới", "Bật/tắt trạng thái món ăn hết hàng", "Thống kê doanh số theo ngày/tuần"]
-        },
-        {
-          name: "Driver App (Tài Xế)",
-          role: "Mobile App (Expo / Mobile)",
-          description: "Ứng dụng dành cho tài xế giao hàng nhận thông báo đơn trong khu vực, bản đồ chỉ đường và xác nhận giao thành công.",
-          tech: ["Expo", "Geolocation API", "Push Notifications", "TypeScript"],
-          features: ["Nhận cuốc nhanh với thông tin cước phí rõ ràng", "Bản đồ điều hướng đến nhà hàng & khách", "Ví thu nhập và lịch sử chuyến giao"]
-        }
-      ],
-      demoUrl: "https://placeholder-food-demo.com",
-      githubUrl: "https://github.com/Giabao96206/ShoppeFood_FE"
-    },
-    {
-      id: "desktop-robot",
-      title: "Raspberry Pi Conversational Robot",
-      subtitle: "Robot Để Bàn Tương Tác & Giao Tiếp Bằng Giọng Nói",
-      category: "Hardware & IoT / Intelligent Systems",
-      description: "Robot để bàn thông minh sử dụng máy tính nhúng Raspberry Pi, hướng tới khả năng giao tiếp ngôn ngữ tự nhiên và tương tác biểu cảm với người dùng tại bàn làm việc.",
-      role: "Hardware Prototyping & Software Integration",
-      status: "Hardware Prototyping / R&D",
-      themeColor: "#a855f7",
-      tags: ["Raspberry Pi", "Linux", "Speech Processing", "GPIO Control", "IoT Hardware"],
-      features: [
-        "Phần cứng cốt lõi trên nền tảng Raspberry Pi nhỏ gọn, dễ dàng đặt trên bàn làm việc cá nhân.",
-        "Module thu âm microphone và loa ngoài cho phép giao tiếp hai chiều giữa người và robot.",
-        "Xử lý tín hiệu âm thanh và chuyển đổi giọng nói thành văn bản để tương tác hội thoại cơ bản.",
-        "Điều khiển tín hiệu GPIO để thể hiện phản hồi xúc giác hoặc đèn trạng thái tương tác."
-      ],
-      architectureOverview: "Kiến trúc cầu nối phần cứng - phần mềm: Tín hiệu âm thanh từ Mic USB đi vào hệ thống xử lý trên Raspberry Pi OS, chạy logic phân tích hội thoại và phản hồi qua loa cùng các đèn LED trạng thái thông qua chân GPIO.",
-      hardwareSpecs: [
-        {
-          component: "Bộ xử lý trung tâm",
-          purpose: "Điều phối toàn bộ logic xử lý và lưu trữ",
-          details: "Raspberry Pi Single-Board Computer chạy Linux OS"
-        },
-        {
-          component: "Microphone Array & Sound Card",
-          purpose: "Thu âm giọng nói người dùng",
-          details: "USB Audio Input với bộ lọc tạp âm môi trường"
-        },
-        {
-          component: "Hệ thống Loa ngoài (Speaker)",
-          purpose: "Phát giọng nói phản hồi và âm thanh báo hiệu",
-          details: "Mini Amplified Speaker Module"
-        },
-        {
-          component: "GPIO Control & Status Indicator",
-          purpose: "Hiển thị biểu cảm và trạng thái lắng nghe",
-          details: "LED Ring & Motor/Servo điều hướng góc nhìn"
-        }
-      ],
-      demoUrl: "https://placeholder-robot-demo.com",
-      githubUrl: "https://github.com/Giabao96206/Raspberry_Pi_AI"
-    }
-  ] as ProjectItem[],
+  projects: projectCatalog,
 
   achievements: [
     {

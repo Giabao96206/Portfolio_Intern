@@ -1,0 +1,76 @@
+import type { ProjectItem } from './portfolioData';
+import images from './projectImages.json';
+
+const repo = (name: string, label = name) => ({ label, url: `https://github.com/Giabao96206/${name}` });
+
+export const projectCatalog: ProjectItem[] = [
+  {
+    id: 'notflix', title: 'NotFlix', subtitle: 'Xem phim & kết nối cộng đồng', category: 'Web application',
+    description: 'Website giải trí kết hợp khám phá phim, trình phát video và các tương tác xã hội. Từ tìm một bộ phim đến trò chuyện với bạn bè, trải nghiệm được xây dựng trong cùng một nền tảng.',
+    role: 'Web fullstack', status: 'Đồ án cơ sở',
+    tags: ['HTML / CSS', 'JavaScript', 'Node.js', 'Express', 'MongoDB', 'Socket.IO', 'Video.js'],
+    features: ['Tìm kiếm, lọc và xem thông tin phim; lưu phim yêu thích.', 'Phát video và điều khiển quá trình xem.', 'Tài khoản, kết bạn, bình luận và nhắn tin thời gian thực.', 'Trang quản trị người dùng, danh sách phim và thống kê.'],
+    architectureOverview: 'Giao diện HTML/CSS/JavaScript kết nối API Node.js/Express; Socket.IO phục vụ tương tác realtime. Manifest repo có MongoDB/Mongoose và MSSQL, cùng Video.js cho trình phát. Ảnh giao diện được trích từ báo cáo đồ án.',
+    githubUrl: repo('NotFlix').url, repositories: [repo('NotFlix', 'Mã nguồn NotFlix')], images: images.movie, themeColor: '#22d3ee',
+  },
+  {
+    id: 'shoppefood', title: 'ShoppeFood', subtitle: 'Hệ sinh thái đặt món & giao đồ ăn', category: 'Mobile & backend',
+    description: 'Ứng dụng đặt món với luồng khám phá nhà hàng, chọn món, giỏ hàng và quản lý đơn. Phần khách hàng kết nối backend riêng, bổ sung nhắn tin và thông báo thời gian thực.',
+    role: 'Mobile & API', status: 'Đang phát triển',
+    tags: ['React Native', 'Expo', 'TypeScript', 'Express', 'MongoDB', 'Socket.IO', 'Cloudinary'],
+    features: ['Duyệt nhà hàng, xem thực đơn, tùy chọn món và cập nhật giỏ hàng.', 'Đăng ký, xác thực tài khoản, quản lý hồ sơ và món yêu thích.', 'Đặt món, xem đơn hàng và trao đổi qua tin nhắn realtime.', 'Backend có JWT, upload ảnh Cloudinary, email và tích hợp Gemini.'],
+    architectureOverview: 'ShoppeFood_FE dùng React Native/Expo, Expo Router và Axios. ShoppeFood_BE dùng Express/TypeScript, Mongoose/MongoDB và Socket.IO. Báo cáo Food App còn giới thiệu luồng tài xế và nhà hàng; ảnh trong thư viện phản ánh phiên bản trong báo cáo.',
+    note: 'Repo ShoppeFood_Res hiện là khung Expo cho ứng dụng nhà hàng; các màn hình bếp và thực đơn bên dưới là ảnh từ báo cáo Food App.',
+    githubUrl: repo('ShoppeFood_FE').url, repositories: [repo('ShoppeFood_FE', 'Ứng dụng khách hàng'), repo('ShoppeFood_BE', 'Backend API'), repo('ShoppeFood_Res', 'Ứng dụng nhà hàng')],
+    images: images.food, themeColor: '#fb923c',
+  },
+  {
+    id: 'nightwave', title: 'Nightwave', subtitle: 'Ứng dụng nghe nhạc trên Android', category: 'Mobile application',
+    description: 'Trình nghe nhạc lấy cảm hứng từ Spotify, kết nối catalog thật qua backend nhạc riêng. Giao diện gồm trang chủ, tìm kiếm, thư viện, mini-player và trình phát toàn màn hình.',
+    role: 'React Native app', status: 'Có bản build Android',
+    tags: ['React Native', 'Expo', 'TypeScript', 'expo-audio', 'Zustand', 'AsyncStorage', 'Express'],
+    features: ['Tìm bài hát, khám phá playlist và xem lịch sử nghe.', 'Điều khiển phát nhạc, hàng đợi, shuffle, repeat và lời bài hát.', 'Lưu yêu thích, playlist và lịch sử cục bộ.', 'Đổi địa chỉ máy chủ nhạc ngay trong thư viện.'],
+    architectureOverview: 'Ứng dụng Expo sử dụng expo-audio cho playback, Zustand/AsyncStorage để lưu thư viện và hàng đợi. Backend mp3-api được giữ dưới dạng submodule. Playlist cá nhân lưu trên thiết bị; chưa có đồng bộ tài khoản hoặc tải nhạc offline.',
+    note: 'Ảnh chụp từ ứng dụng thực tế; ảnh trình phát ghi nhận một lần backend hết thời gian phản hồi. Khả năng phát nhạc phụ thuộc máy chủ nhạc đang chạy.',
+    githubUrl: repo('Spotify_React_Native').url, repositories: [repo('Spotify_React_Native', 'Mã nguồn Nightwave')], images: images.music, themeColor: '#4ade80',
+  },
+  {
+    id: 'giaodiem', title: 'Giao Điểm', subtitle: 'Nền tảng mạng xã hội', category: 'Fullstack web',
+    description: 'Nền tảng mạng xã hội với hồ sơ, kết nối bạn bè, bảng tin, bài viết và Messenger. Dự án tổ chức theo monorepo, tách ứng dụng web, API và các package dùng chung.',
+    role: 'Web & API', status: 'Đang phát triển',
+    tags: ['Next.js', 'React', 'NestJS', 'PostgreSQL', 'Prisma', 'Redis', 'Socket.IO', 'BullMQ'],
+    features: ['Hồ sơ, kết bạn, theo dõi và bảng tin theo nhiều chế độ.', 'Bài viết, cảm xúc, bình luận, tìm kiếm và thông báo in-app.', 'Messenger cá nhân/nhóm và tích hợp cuộc gọi WebRTC.', 'Stories 24 giờ, Reels HLS và xử lý media qua FFmpeg.'],
+    architectureOverview: 'Web Next.js kết nối REST API NestJS, PostgreSQL/Prisma làm nguồn dữ liệu chính. Redis/BullMQ xử lý tác vụ nền, Socket.IO đồng bộ realtime; media dùng Cloudinary hoặc MinIO. SocialAI là service nghiên cứu riêng, chưa tích hợp vào luồng sản phẩm; mobile thuộc giai đoạn tiếp theo.',
+    githubUrl: repo('Facebook').url, repositories: [repo('Facebook', 'Mã nguồn Giao Điểm')], themeColor: '#818cf8',
+  },
+  {
+    id: 'huevi', title: 'Huevi', subtitle: 'Chỉnh ảnh & chia sẻ màu sắc', category: 'Mobile & image processing',
+    description: 'Ứng dụng kết hợp chỉnh sửa ảnh, khám phá phong cách màu và chia sẻ nội dung trong cộng đồng. Người dùng có thể lấy bảng màu từ ảnh và áp dụng màu tham chiếu cho ảnh của mình.',
+    role: 'Mobile & services', status: 'Đang phát triển',
+    tags: ['Expo', 'React Native', 'NestJS', 'Prisma', 'PostgreSQL', 'Python', 'FastAPI'],
+    features: ['Chỉnh ảnh qua PhotoLab và lấy màu HEX/RGB từ ảnh.', 'Trích xuất bảng màu và chia sẻ phong cách màu.', 'Chuyển màu theo ảnh tham chiếu với mức cường độ tùy chỉnh.', 'API cộng đồng, tài khoản và lưu trữ ảnh riêng tư tương thích S3.'],
+    architectureOverview: 'Expo là client, NestJS/PostgreSQL phục vụ API cộng đồng. FastAPI bọc Gradia để xử lý chuyển màu bằng CPU, với các phương pháp Reinhard, Forgy, Sliced Wasserstein và Kantorovich.',
+    note: 'Sử dụng editor PhotoLab và engine Gradia; giữ thông tin giấy phép MIT của các dự án gốc.',
+    githubUrl: repo('Huevi').url, repositories: [repo('Huevi', 'Mã nguồn Huevi')], themeColor: '#f472b6',
+  },
+  {
+    id: 'watcher', title: 'Watcher', subtitle: 'Theo dõi an ninh & tên miền giả mạo', category: 'Linux & security',
+    description: 'Bản triển khai và mở rộng Watcher trên Ubuntu để theo dõi nguồn tin an ninh, báo cáo phishing và tên miền nghi giả mạo. Dashboard hỗ trợ quét theo yêu cầu và điều phối các worker.',
+    role: 'Linux & system integration', status: 'Triển khai trên Ubuntu',
+    tags: ['Python', 'Django', 'MySQL', 'SQLite', 'dnstwist', 'Tailscale', 'Telegram'],
+    features: ['Giao diện tiếng Việt, tiếng Anh và chế độ song ngữ.', 'Thu thập RSS, báo cáo phishing và quét dnstwist.', 'Điều phối worker; lưu kết quả SQLite khi mất kết nối để gửi bù.', 'Menu Telegram hỗ trợ quản lý và kích hoạt quét.'],
+    architectureOverview: 'Máy chủ lưu dữ liệu tập trung MySQL; worker tiếp tục quét từ cấu hình lưu cục bộ và gửi lại kết quả khi có mạng. Tài liệu repo mô tả điều phối năm máy qua Tailscale.',
+    note: 'Phát triển từ thalesgroup-cert/Watcher; giữ giấy phép và thông tin tác giả gốc.',
+    githubUrl: repo('Linux_Final_V2').url, repositories: [repo('Linux_Final_V2', 'Mã nguồn & tài liệu Watcher')], themeColor: '#fbbf24',
+  },
+  {
+    id: 'raspberry-ai', title: 'Raspberry Pi AI', subtitle: 'Chatbot giọng nói trên thiết bị nhúng', category: 'Hardware & AI',
+    description: 'Dự án chatbot giọng nói trên Raspberry Pi: nhấn nút, nói và nhận phản hồi bằng âm thanh. Kết hợp phần mềm AI với màn hình, microphone và loa của Whisplay HAT.',
+    role: 'IoT & AI integration', status: 'Dự án tích hợp mã nguồn mở',
+    tags: ['Raspberry Pi', 'TypeScript', 'Node.js', 'Python', 'Speech-to-text', 'Text-to-speech'],
+    features: ['Thu âm và tương tác hội thoại thông qua nút bấm.', 'Kết nối pipeline nhận dạng giọng nói, mô hình ngôn ngữ và tổng hợp giọng nói.', 'Hiển thị thông tin trên LCD và phát phản hồi qua loa.', 'Script cấu hình, build và khởi động dịch vụ trên Raspberry Pi.'],
+    architectureOverview: 'README mô tả Raspberry Pi Zero 2W/5 với PiSugar Whisplay HAT và pin PiSugar. Hệ thống kết hợp TypeScript/Node.js và Python, có cấu hình nhiều nhà cung cấp AI; khả năng offline phụ thuộc phần cứng và mô hình.',
+    note: 'Dựa trên PiSugar/whisplay-ai-chatbot (GPL-3.0). Repo hiện giữ README upstream; chưa có đủ thông tin để xác định riêng các thay đổi cá nhân.',
+    githubUrl: repo('Raspberry_Pi_AI').url, repositories: [repo('Raspberry_Pi_AI', 'Mã nguồn Raspberry Pi AI')], themeColor: '#c084fc',
+  },
+];

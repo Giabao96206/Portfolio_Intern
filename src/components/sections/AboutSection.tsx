@@ -1,3 +1,4 @@
+import { useLanguage } from '../../i18n/language';
 import React, { useState } from 'react';
 import { SectionHeader } from '../common/SectionHeader';
 import { portfolioData } from '../../data/portfolioData';
@@ -5,6 +6,8 @@ import { GraduationCap, MapPin, Sparkles, BookOpen, Cpu, Languages, CheckCircle2
 import { soundFX } from '../../utils/soundEffects';
 
 export const AboutSection: React.FC = () => {
+  const { t } = useLanguage();
+
   const { personal } = portfolioData;
   const [tilt, setTilt] = useState({ x: 0, y: 0 });
 
@@ -60,7 +63,7 @@ export const AboutSection: React.FC = () => {
         <SectionHeader
           number="01"
           badge="Story & Identity"
-          title="About The Developer"
+          title={t("About The Developer")}
           description="Khám phá hành trình học tập, tư duy kỹ thuật và niềm đam mê xây dựng các sản phẩm số của một sinh viên Công nghệ thông tin VKU."
         />
 
@@ -84,7 +87,7 @@ export const AboutSection: React.FC = () => {
               <div className="relative aspect-[4/4.5] rounded-xl overflow-hidden bg-gradient-to-tr from-slate-900 to-slate-800 border border-white/10 mb-6">
                 <img
                   src={personal.avatarPlaceholder}
-                  alt={personal.name}
+                  alt={t(personal.name)}
                   className="w-full h-full object-cover object-center grayscale contrast-125 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500"
                 />
                 {/* Cyber Scanline Overlay */}
@@ -94,35 +97,32 @@ export const AboutSection: React.FC = () => {
                 <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between p-2.5 rounded-lg bg-black/80 backdrop-blur-md border border-white/10">
                   <div className="flex items-center gap-2">
                     <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse shadow-[0_0_8px_#22c55e]" />
-                    <span className="text-xs font-mono text-zinc-300">VKU 3RD YEAR STUDENT</span>
+                    <span className="text-xs font-mono text-zinc-300">{t("VKU 3RD YEAR STUDENT")}</span>
                   </div>
-                  <span className="text-[10px] font-mono text-cyan-400 uppercase tracking-wider">
-                    ACTIVE DEV
-                  </span>
+                  <span className="text-[10px] font-mono text-cyan-400 uppercase tracking-wider">{t(" ACTIVE DEV ")}</span>
                 </div>
               </div>
 
               {/* Quick Bio Info Tags */}
               <div className="space-y-3 font-mono text-xs">
                 <div className="flex items-center justify-between py-2 border-b border-white/10">
-                  <span className="text-zinc-500">UNIVERSITY</span>
+                  <span className="text-zinc-500">{t("UNIVERSITY")}</span>
                   <span className="text-zinc-200 text-right font-sans font-medium text-xs max-w-[240px]">
-                    {personal.universityShort} (VKU)
-                  </span>
+                    {t(personal.universityShort)}{t(" (VKU) ")}</span>
                 </div>
                 <div className="flex items-center justify-between py-2 border-b border-white/10">
-                  <span className="text-zinc-500">ACADEMIC YEAR</span>
-                  <span className="text-cyan-400 font-semibold">{personal.yearOfStudy}</span>
+                  <span className="text-zinc-500">{t("ACADEMIC YEAR")}</span>
+                  <span className="text-cyan-400 font-semibold">{t(personal.yearOfStudy)}</span>
                 </div>
                 <div className="flex items-center justify-between py-2 border-b border-white/10">
-                  <span className="text-zinc-500">JAPANESE LEVEL</span>
-                  <span className="text-purple-400 font-semibold">{personal.japaneseLevel} (Studying)</span>
+                  <span className="text-zinc-500">{t("JAPANESE LEVEL")}</span>
+                  <span className="text-purple-400 font-semibold">{t(personal.japaneseLevel)}{t(" (Studying)")}</span>
                 </div>
                 <div className="flex items-center justify-between py-2">
-                  <span className="text-zinc-500">LOCATION</span>
+                  <span className="text-zinc-500">{t("LOCATION")}</span>
                   <span className="text-zinc-300 flex items-center gap-1">
                     <MapPin className="w-3.5 h-3.5 text-cyan-400" />
-                    <span>{personal.location}</span>
+                    <span>{t(personal.location)}</span>
                   </span>
                 </div>
               </div>
@@ -135,14 +135,14 @@ export const AboutSection: React.FC = () => {
             <div className="glass-panel rounded-2xl p-6 sm:p-8 border border-white/10 mb-8">
               <h3 className="font-heading text-xl sm:text-2xl font-bold text-white mb-4 flex items-center gap-2.5">
                 <BookOpen className="w-5 h-5 text-cyan-400" />
-                <span>Khao khát kiến tạo qua từng dòng mã</span>
+                <span>{t("Khao khát kiến tạo qua từng dòng mã")}</span>
               </h3>
               <p className="text-base text-zinc-300 leading-relaxed mb-4">
-                {personal.bioSummary}
+                {t(personal.bioSummary)}
               </p>
               <div className="space-y-3 text-sm text-zinc-400 leading-relaxed">
                 {personal.aboutParagraphs.map((paragraph, idx) => (
-                  <p key={idx}>{paragraph}</p>
+                  <p key={idx}>{t(paragraph)}</p>
                 ))}
               </div>
 
@@ -150,19 +150,19 @@ export const AboutSection: React.FC = () => {
               <div className="mt-6 pt-6 border-t border-white/10 grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" />
-                  <span className="text-xs text-zinc-300">Tư duy lập trình có cấu trúc & kiến trúc module</span>
+                  <span className="text-xs text-zinc-300">{t("Tư duy lập trình có cấu trúc & kiến trúc module")}</span>
                 </div>
                 <div className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" />
-                  <span className="text-xs text-zinc-300">Trải nghiệm người dùng mượt mà và tương tác có chiều sâu</span>
+                  <span className="text-xs text-zinc-300">{t("Trải nghiệm người dùng mượt mà và tương tác có chiều sâu")}</span>
                 </div>
                 <div className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-purple-400 shrink-0 mt-0.5" />
-                  <span className="text-xs text-zinc-300">Cầu nối thực tiễn giữa phần mềm và thiết bị nhúng IoT</span>
+                  <span className="text-xs text-zinc-300">{t("Cầu nối thực tiễn giữa phần mềm và thiết bị nhúng IoT")}</span>
                 </div>
                 <div className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-purple-400 shrink-0 mt-0.5" />
-                  <span className="text-xs text-zinc-300">Tinh thần tự học bền bỉ & rèn luyện ngoại ngữ JLPT N4</span>
+                  <span className="text-xs text-zinc-300">{t("Tinh thần tự học bền bỉ & rèn luyện ngoại ngữ JLPT N4")}</span>
                 </div>
               </div>
             </div>
@@ -170,7 +170,7 @@ export const AboutSection: React.FC = () => {
             {/* Journey Milestones Timeline */}
             <div>
               <h4 className="font-mono text-xs uppercase tracking-widest text-zinc-400 mb-4 flex items-center gap-2">
-                <span>LEARNING & TECH EVOLUTION TIMELINE</span>
+                <span>{t("LEARNING & TECH EVOLUTION TIMELINE")}</span>
               </h4>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -184,7 +184,7 @@ export const AboutSection: React.FC = () => {
                     >
                       <div className="flex items-center justify-between mb-2">
                         <span className="text-[10px] font-mono tracking-wider text-cyan-400 uppercase">
-                          {item.period}
+                          {t(item.period)}
                         </span>
                         <div
                           className="w-7 h-7 rounded-lg flex items-center justify-center transition-transform group-hover:scale-110"
@@ -194,10 +194,10 @@ export const AboutSection: React.FC = () => {
                         </div>
                       </div>
                       <h5 className="font-heading font-semibold text-sm text-white mb-1">
-                        {item.title}
+                        {t(item.title)}
                       </h5>
                       <p className="text-xs text-zinc-400 leading-normal">
-                        {item.desc}
+                        {t(item.desc)}
                       </p>
                     </div>
                   );

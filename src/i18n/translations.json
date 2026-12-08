@@ -1,0 +1,2427 @@
+{
+  "STUDIO WORKSPACE": {
+    "vi": "Góc làm việc",
+    "en": "STUDIO WORKSPACE",
+    "ja": "ワークスペース"
+  },
+  "Click to explore About Me": {
+    "vi": "Khám phá phần giới thiệu",
+    "en": "Click to explore About Me",
+    "ja": "自己紹介を見る"
+  },
+  "COMPUTE & STACK": {
+    "vi": "Công nghệ & hệ thống",
+    "en": "COMPUTE & STACK",
+    "ja": "技術とシステム"
+  },
+  "Click to explore Tech Stack": {
+    "vi": "Khám phá công nghệ sử dụng",
+    "en": "Click to explore Tech Stack",
+    "ja": "使用技術を見る"
+  },
+  "FLAGSHIP PROJECTS": {
+    "vi": "Dự án tiêu biểu",
+    "en": "FLAGSHIP PROJECTS",
+    "ja": "主なプロジェクト"
+  },
+  "Click to explore 3 Flagship Projects": {
+    "vi": "Khám phá các dự án",
+    "en": "Explore projects",
+    "ja": "プロジェクトを見る"
+  },
+  "Overview": {
+    "vi": "Tổng quan",
+    "en": "Overview",
+    "ja": "概要"
+  },
+  "Workspace": {
+    "vi": "Không gian làm việc",
+    "en": "Workspace",
+    "ja": "作業スペース"
+  },
+  "Compute Rack": {
+    "vi": "Hệ thống máy chủ",
+    "en": "Compute Rack",
+    "ja": "サーバーラック"
+  },
+  "Rooftop Lab": {
+    "vi": "Phòng lab sân thượng",
+    "en": "Rooftop Lab",
+    "ja": "屋上ラボ"
+  },
+  "3D Architectural Sanctuary": {
+    "vi": "Không gian kiến trúc 3D",
+    "en": "3D Architectural Sanctuary",
+    "ja": "3Dアーキテクチャ空間"
+  },
+  "WebGL is not supported or hardware acceleration is disabled. Enjoy the interactive portfolio content below!": {
+    "vi": "Trình duyệt không hỗ trợ WebGL hoặc tăng tốc phần cứng đang tắt. Hãy khám phá nội dung portfolio bên dưới!",
+    "en": "WebGL is not supported or hardware acceleration is disabled. Enjoy the interactive portfolio content below!",
+    "ja": "WebGLに対応していないか、ハードウェアアクセラレーションが無効です。下のポートフォリオをご覧ください。"
+  },
+  "Reset góc nhìn mặc định": {
+    "vi": "Reset góc nhìn mặc định",
+    "en": "Reset camera view",
+    "ja": "視点をリセット"
+  },
+  "Reset default view": {
+    "vi": "Đặt lại góc nhìn",
+    "en": "Reset default view",
+    "ja": "視点をリセット"
+  },
+  "RESET": {
+    "vi": "ĐẶT LẠI",
+    "en": "RESET",
+    "ja": "リセット"
+  },
+  "DRAG TO ROTATE 360° · PINCH/SCROLL TO ZOOM · CLICK PINS TO EXPLORE": {
+    "vi": "KÉO ĐỂ XOAY 360° · CUỘN/CHỤM ĐỂ THU PHÓNG · BẤM ĐIỂM ĐỂ KHÁM PHÁ",
+    "en": "DRAG TO ROTATE 360° · PINCH/SCROLL TO ZOOM · CLICK PINS TO EXPLORE",
+    "ja": "ドラッグで360°回転・スクロールでズーム・ピンを押して探索"
+  },
+  "VKU CREATIVE DEVELOPER": {
+    "vi": "LẬP TRÌNH VIÊN SÁNG TẠO VKU",
+    "en": "VKU CREATIVE DEVELOPER",
+    "ja": "VKU クリエイティブ開発者"
+  },
+  "·": {
+    "vi": "·",
+    "en": "·",
+    "ja": "·"
+  },
+  "· 2026": {
+    "vi": "· 2026",
+    "en": "· 2026",
+    "ja": "· 2026"
+  },
+  "BUILT WITH": {
+    "vi": "XÂY DỰNG VỚI",
+    "en": "BUILT WITH",
+    "ja": "使用技術"
+  },
+  "REACT 19": {
+    "vi": "REACT 19",
+    "en": "REACT 19",
+    "ja": "REACT 19"
+  },
+  "THREE.JS": {
+    "vi": "THREE.JS",
+    "en": "THREE.JS",
+    "ja": "THREE.JS"
+  },
+  "GSAP": {
+    "vi": "GSAP",
+    "en": "GSAP",
+    "ja": "GSAP"
+  },
+  "TAILWIND": {
+    "vi": "TAILWIND",
+    "en": "TAILWIND",
+    "ja": "TAILWIND"
+  },
+  "BACK TO TOP": {
+    "vi": "VỀ ĐẦU TRANG",
+    "en": "BACK TO TOP",
+    "ja": "トップへ戻る"
+  },
+  "©": {
+    "vi": "©",
+    "en": "©",
+    "ja": "©"
+  },
+  "· All rights reserved.": {
+    "vi": "· Bảo lưu mọi quyền.",
+    "en": "· All rights reserved.",
+    "ja": "・無断転載を禁じます。"
+  },
+  "Crafted with passion for interactive 3D digital experiences": {
+    "vi": "Được tạo nên từ niềm đam mê trải nghiệm số 3D tương tác",
+    "en": "Crafted with passion for interactive 3D digital experiences",
+    "ja": "インタラクティブな3D体験への情熱を込めて"
+  },
+  "About": {
+    "vi": "Giới thiệu",
+    "en": "About",
+    "ja": "自己紹介"
+  },
+  "Stack": {
+    "vi": "Công nghệ",
+    "en": "Stack",
+    "ja": "使用技術"
+  },
+  "Projects": {
+    "vi": "Dự án",
+    "en": "Projects",
+    "ja": "プロジェクト"
+  },
+  "Activities": {
+    "vi": "Hoạt động",
+    "en": "Activities",
+    "ja": "活動"
+  },
+  "Japanese N4": {
+    "vi": "Tiếng Nhật N4",
+    "en": "Japanese N4",
+    "ja": "日本語 N4"
+  },
+  "Contact": {
+    "vi": "Liên hệ",
+    "en": "Contact",
+    "ja": "お問い合わせ"
+  },
+  "VKU DEV": {
+    "vi": "VKU DEV",
+    "en": "VKU DEV",
+    "ja": "VKU DEV"
+  },
+  "CLASS OF 2026 · IT": {
+    "vi": "KHÓA 2026 · CNTT",
+    "en": "CLASS OF 2026 · IT",
+    "ja": "2026年・情報技術"
+  },
+  "Let's Talk": {
+    "vi": "Trò chuyện nhé",
+    "en": "Let's Talk",
+    "ja": "お話ししましょう"
+  },
+  "Toggle sound": {
+    "vi": "Bật/tắt âm thanh",
+    "en": "Toggle sound",
+    "ja": "サウンド切り替え"
+  },
+  "Toggle navigation menu": {
+    "vi": "Mở/đóng menu điều hướng",
+    "en": "Toggle navigation menu",
+    "ja": "ナビゲーションを開閉"
+  },
+  "Let's Build Something": {
+    "vi": "Cùng xây dựng điều mới",
+    "en": "Let's Build Something",
+    "ja": "一緒につくりましょう"
+  },
+  "00 HERO": {
+    "vi": "00 TỔNG QUAN",
+    "en": "00 HERO",
+    "ja": "00 概要"
+  },
+  "01 ABOUT": {
+    "vi": "01 GIỚI THIỆU",
+    "en": "01 ABOUT",
+    "ja": "01 自己紹介"
+  },
+  "02 STACK": {
+    "vi": "02 CÔNG NGHỆ",
+    "en": "02 STACK",
+    "ja": "02 使用技術"
+  },
+  "03 PROJECTS": {
+    "vi": "03 DỰ ÁN",
+    "en": "03 PROJECTS",
+    "ja": "03 プロジェクト"
+  },
+  "04 ACTIVITIES": {
+    "vi": "04 HOẠT ĐỘNG",
+    "en": "04 ACTIVITIES",
+    "ja": "04 活動"
+  },
+  "05 JAPANESE": {
+    "vi": "05 TIẾNG NHẬT",
+    "en": "05 JAPANESE",
+    "ja": "05 日本語"
+  },
+  "06 CONTACT": {
+    "vi": "06 LIÊN HỆ",
+    "en": "06 CONTACT",
+    "ja": "06 お問い合わせ"
+  },
+  "Nền tảng IT & Thuật toán": {
+    "vi": "Nền tảng IT & Thuật toán",
+    "en": "IT & algorithm foundations",
+    "ja": "ITとアルゴリズムの基礎"
+  },
+  "Core Computer Science Foundations": {
+    "vi": "Nền tảng khoa học máy tính",
+    "en": "Core Computer Science Foundations",
+    "ja": "コンピューターサイエンスの基礎"
+  },
+  "Rèn luyện tư duy thuật toán, cấu trúc dữ liệu và lập trình hướng đối tượng với Java tại giảng đường VKU.": {
+    "vi": "Rèn luyện tư duy thuật toán, cấu trúc dữ liệu và lập trình hướng đối tượng với Java tại giảng đường VKU.",
+    "en": "Developing algorithmic thinking, data structures and object-oriented programming with Java at VKU.",
+    "ja": "VKUでJavaを通じ、アルゴリズム的思考、データ構造、オブジェクト指向を学んでいます。"
+  },
+  "Hệ sinh thái Web & Mobile": {
+    "vi": "Hệ sinh thái Web & Mobile",
+    "en": "Web & mobile ecosystem",
+    "ja": "Web・モバイルの技術"
+  },
+  "Fullstack & Cross-Platform Engineering": {
+    "vi": "Kỹ thuật fullstack & đa nền tảng",
+    "en": "Fullstack & Cross-Platform Engineering",
+    "ja": "フルスタック・クロスプラットフォーム開発"
+  },
+  "Xây dựng các giải pháp ứng dụng đa nền tảng với TypeScript, React.js, Expo và kiến trúc module NestJS.": {
+    "vi": "Xây dựng các giải pháp ứng dụng đa nền tảng với TypeScript, React.js, Expo và kiến trúc module NestJS.",
+    "en": "Building cross-platform applications with TypeScript, React.js, Expo and modular NestJS architecture.",
+    "ja": "TypeScript、React.js、Expo、NestJSを使って、クロスプラットフォームのアプリを開発しています。"
+  },
+  "Khám phá Phần cứng & IoT": {
+    "vi": "Khám phá Phần cứng & IoT",
+    "en": "Hardware & IoT exploration",
+    "ja": "ハードウェアとIoTの探究"
+  },
+  "Hardware-Software Bridge": {
+    "vi": "Kết nối phần cứng và phần mềm",
+    "en": "Hardware-Software Bridge",
+    "ja": "ハードウェアとソフトウェアの橋渡し"
+  },
+  "Mở rộng sang phần cứng nhúng với Raspberry Pi, chế tạo Robot để bàn tương tác giọng nói và xe Robocar.": {
+    "vi": "Mở rộng sang phần cứng nhúng với Raspberry Pi, chế tạo Robot để bàn tương tác giọng nói và xe Robocar.",
+    "en": "Exploring embedded hardware with Raspberry Pi, voice-interactive desktop robots and Robocar vehicles.",
+    "ja": "Raspberry Pi、音声対話ロボット、Robocarを通じ、組み込み機器の世界を探究しています。"
+  },
+  "Mở rộng Ngôn ngữ Quốc tế": {
+    "vi": "Mở rộng Ngôn ngữ Quốc tế",
+    "en": "International language learning",
+    "ja": "外国語学習"
+  },
+  "Japanese Learning (JLPT N4)": {
+    "vi": "Học tiếng Nhật (JLPT N4)",
+    "en": "Japanese Learning (JLPT N4)",
+    "ja": "日本語学習（JLPT N4）"
+  },
+  "Rèn luyện tính kỷ luật và trau dồi tiếng Nhật trình độ N4 để tiếp cận kiến thức và môi trường đa văn hóa.": {
+    "vi": "Rèn luyện tính kỷ luật và trau dồi tiếng Nhật trình độ N4 để tiếp cận kiến thức và môi trường đa văn hóa.",
+    "en": "Building discipline and studying Japanese at N4 level to access technical knowledge and multicultural environments.",
+    "ja": "学習習慣を身につけ、技術知識や異文化に触れるためにN4レベルの日本語を学んでいます。"
+  },
+  "Story & Identity": {
+    "vi": "Câu chuyện & bản sắc",
+    "en": "Story & Identity",
+    "ja": "歩みと自分らしさ"
+  },
+  "About The Developer": {
+    "vi": "Về lập trình viên",
+    "en": "About The Developer",
+    "ja": "開発者について"
+  },
+  "Khám phá hành trình học tập, tư duy kỹ thuật và niềm đam mê xây dựng các sản phẩm số của một sinh viên Công nghệ thông tin VKU.": {
+    "vi": "Khám phá hành trình học tập, tư duy kỹ thuật và niềm đam mê xây dựng các sản phẩm số của một sinh viên Công nghệ thông tin VKU.",
+    "en": "My learning journey, engineering mindset and interest in building digital products as an IT student at VKU.",
+    "ja": "VKUの情報技術専攻の学生として、学びの歩み、技術への考え方、デジタル製品づくりへの関心を紹介します。"
+  },
+  "VKU 3RD YEAR STUDENT": {
+    "vi": "SINH VIÊN NĂM 3 VKU",
+    "en": "VKU 3RD YEAR STUDENT",
+    "ja": "VKU大学3年生"
+  },
+  "ACTIVE DEV": {
+    "vi": "ĐANG PHÁT TRIỂN",
+    "en": "ACTIVE DEV",
+    "ja": "開発中"
+  },
+  "UNIVERSITY": {
+    "vi": "TRƯỜNG ĐẠI HỌC",
+    "en": "UNIVERSITY",
+    "ja": "大学"
+  },
+  "(VKU)": {
+    "vi": "(VKU)",
+    "en": "(VKU)",
+    "ja": "(VKU)"
+  },
+  "ACADEMIC YEAR": {
+    "vi": "NĂM HỌC",
+    "en": "ACADEMIC YEAR",
+    "ja": "学年"
+  },
+  "JAPANESE LEVEL": {
+    "vi": "TRÌNH ĐỘ TIẾNG NHẬT",
+    "en": "JAPANESE LEVEL",
+    "ja": "日本語レベル"
+  },
+  "(Studying)": {
+    "vi": "(Đang học)",
+    "en": "(Studying)",
+    "ja": "（学習中）"
+  },
+  "LOCATION": {
+    "vi": "ĐỊA ĐIỂM",
+    "en": "LOCATION",
+    "ja": "所在地"
+  },
+  "Khao khát kiến tạo qua từng dòng mã": {
+    "vi": "Khao khát kiến tạo qua từng dòng mã",
+    "en": "Creating through every line of code",
+    "ja": "一行のコードから、ものづくりへ"
+  },
+  "Tư duy lập trình có cấu trúc & kiến trúc module": {
+    "vi": "Tư duy lập trình có cấu trúc & kiến trúc module",
+    "en": "Structured programming and modular architecture",
+    "ja": "構造化されたプログラミングとモジュール設計"
+  },
+  "Trải nghiệm người dùng mượt mà và tương tác có chiều sâu": {
+    "vi": "Trải nghiệm người dùng mượt mà và tương tác có chiều sâu",
+    "en": "Smooth user experiences and meaningful interactions",
+    "ja": "滑らかなユーザー体験と意味のある操作"
+  },
+  "Cầu nối thực tiễn giữa phần mềm và thiết bị nhúng IoT": {
+    "vi": "Cầu nối thực tiễn giữa phần mềm và thiết bị nhúng IoT",
+    "en": "Connecting software with embedded IoT devices",
+    "ja": "ソフトウェアとIoT機器をつなぐ"
+  },
+  "Tinh thần tự học bền bỉ & rèn luyện ngoại ngữ JLPT N4": {
+    "vi": "Tinh thần tự học bền bỉ & rèn luyện ngoại ngữ JLPT N4",
+    "en": "Consistent self-learning and Japanese study toward JLPT N4",
+    "ja": "継続的な独学とJLPT N4に向けた日本語学習"
+  },
+  "LEARNING & TECH EVOLUTION TIMELINE": {
+    "vi": "HÀNH TRÌNH HỌC TẬP & PHÁT TRIỂN CÔNG NGHỆ",
+    "en": "LEARNING & TECH EVOLUTION TIMELINE",
+    "ja": "学習と技術の歩み"
+  },
+  "Activities & Challenges": {
+    "vi": "Hoạt động & thử thách",
+    "en": "Activities & Challenges",
+    "ja": "活動と挑戦"
+  },
+  "Competitions & Journey": {
+    "vi": "Cuộc thi & hành trình",
+    "en": "Competitions & Journey",
+    "ja": "コンテストと歩み"
+  },
+  "Quá trình tham gia các sân chơi công nghệ nhằm cọ xát thực tế, thử thách bản thân dưới áp lực thời gian và rèn luyện kỹ năng giải quyết vấn đề.": {
+    "vi": "Quá trình tham gia các sân chơi công nghệ nhằm cọ xát thực tế, thử thách bản thân dưới áp lực thời gian và rèn luyện kỹ năng giải quyết vấn đề.",
+    "en": "Technology competitions help me gain practical experience, work under time pressure and strengthen problem-solving skills.",
+    "ja": "技術コンテストを通じて実践経験を積み、時間制限の中での開発と問題解決力を磨いています。"
+  },
+  "Photo & Certificate Slot": {
+    "vi": "Ảnh & giấy chứng nhận",
+    "en": "Photo & Certificate Slot",
+    "ja": "写真と証明書"
+  },
+  "Placeholder": {
+    "vi": "Chưa có tư liệu",
+    "en": "Placeholder",
+    "ja": "資料準備中"
+  },
+  "": {
+    "vi": "",
+    "en": "",
+    "ja": ""
+  },
+  "Get in Touch": {
+    "vi": "Kết nối với tôi",
+    "en": "Get in Touch",
+    "ja": "お問い合わせ"
+  },
+  "GOT AN IDEA? LET’S BUILD IT.": {
+    "vi": "CÓ Ý TƯỞNG? CÙNG HIỆN THỰC HÓA.",
+    "en": "GOT AN IDEA? LET’S BUILD IT.",
+    "ja": "アイデアを、一緒に形に。"
+  },
+  "I'm always interested in exploring ideas, building products and learning something new. Sẵn sàng kết nối để cùng thảo luận về công nghệ, đồ án và các cơ hội phát triển.": {
+    "vi": "Tôi luôn muốn khám phá ý tưởng, xây dựng sản phẩm và học điều mới. Sẵn sàng kết nối để thảo luận về công nghệ, đồ án và cơ hội phát triển.",
+    "en": "I'm interested in exploring ideas, building products and learning. Let's connect to discuss technology, projects and new opportunities.",
+    "ja": "アイデアの探究、製品づくり、新しい学びに関心があります。技術やプロジェクト、今後の機会について、ぜひお話ししましょう。"
+  },
+  "DIRECT INBOX": {
+    "vi": "HỘP THƯ TRỰC TIẾP",
+    "en": "DIRECT INBOX",
+    "ja": "メール"
+  },
+  "Copy email to clipboard": {
+    "vi": "Sao chép địa chỉ email",
+    "en": "Copy email to clipboard",
+    "ja": "メールアドレスをコピー"
+  },
+  "Email placeholder sẵn sàng thay thế bằng địa chỉ email thực tế của bạn.": {
+    "vi": "Kết nối trực tiếp qua địa chỉ email phía trên.",
+    "en": "Contact me directly at the email address above.",
+    "ja": "上記のメールアドレスからお気軽にご連絡ください。"
+  },
+  "SOCIALS & CODE REPOSITORIES": {
+    "vi": "MẠNG XÃ HỘI & MÃ NGUỒN",
+    "en": "SOCIALS & CODE REPOSITORIES",
+    "ja": "SNSとソースコード"
+  },
+  "GitHub Profile": {
+    "vi": "Trang GitHub",
+    "en": "GitHub Profile",
+    "ja": "GitHubプロフィール"
+  },
+  "LinkedIn Profile": {
+    "vi": "Trang LinkedIn",
+    "en": "LinkedIn Profile",
+    "ja": "LinkedInプロフィール"
+  },
+  "Email Direct": {
+    "vi": "Gửi email",
+    "en": "Email Direct",
+    "ja": "メールを送る"
+  },
+  "VIETNAM (UTC+7)": {
+    "vi": "VIỆT NAM (UTC+7)",
+    "en": "VIETNAM (UTC+7)",
+    "ja": "ベトナム（UTC+7）"
+  },
+  "Gửi lời nhắn hoặc ý tưởng hợp tác": {
+    "vi": "Gửi lời nhắn hoặc ý tưởng hợp tác",
+    "en": "Send a message or collaboration idea",
+    "ja": "メッセージや共同制作のアイデア"
+  },
+  "Để lại thông tin và nội dung bạn muốn trao đổi, tôi sẽ phản hồi trong thời gian sớm nhất!": {
+    "vi": "Để lại thông tin và nội dung bạn muốn trao đổi, tôi sẽ phản hồi trong thời gian sớm nhất!",
+    "en": "Leave your details and a message. I'll get back to you as soon as I can.",
+    "ja": "連絡先とメッセージをご記入ください。できるだけ早くお返事いたします。"
+  },
+  "Tin nhắn đã được gửi thành công!": {
+    "vi": "Tin nhắn đã được gửi thành công!",
+    "en": "Your message has been sent!",
+    "ja": "メッセージを送信しました。"
+  },
+  "Cảm ơn bạn đã liên hệ. Tôi sẽ phản hồi sớm nhất có thể.": {
+    "vi": "Cảm ơn bạn đã liên hệ. Tôi sẽ phản hồi sớm nhất có thể.",
+    "en": "Thank you for reaching out. I'll reply as soon as possible.",
+    "ja": "ご連絡ありがとうございます。できるだけ早くお返事いたします。"
+  },
+  "Your Name / Tên bạn": {
+    "vi": "Tên của bạn",
+    "en": "Your name",
+    "ja": "お名前"
+  },
+  "John Doe": {
+    "vi": "Nguyễn Văn A",
+    "en": "John Doe",
+    "ja": "山田 太郎"
+  },
+  "Email Address": {
+    "vi": "Địa chỉ email",
+    "en": "Email Address",
+    "ja": "メールアドレス"
+  },
+  "john@example.com": {
+    "vi": "john@example.com",
+    "en": "john@example.com",
+    "ja": "john@example.com"
+  },
+  "Message / Nội dung trao đổi": {
+    "vi": "Nội dung trao đổi",
+    "en": "Message",
+    "ja": "メッセージ"
+  },
+  "Hãy chia sẻ về dự án, ý tưởng công nghệ hoặc lời chào kết nối...": {
+    "vi": "Hãy chia sẻ về dự án, ý tưởng công nghệ hoặc lời chào kết nối...",
+    "en": "Tell me about your project, a technical idea, or just say hello...",
+    "ja": "プロジェクトや技術のアイデア、お気軽なご挨拶をお聞かせください…"
+  },
+  "TRANSMIT MESSAGE // GỬI TIN NHẮN": {
+    "vi": "GỬI TIN NHẮN",
+    "en": "SEND MESSAGE",
+    "ja": "メッセージを送信"
+  },
+  "(Learning)": {
+    "vi": "(Đang học)",
+    "en": "(Learning)",
+    "ja": "（学習中）"
+  },
+  "BUILDING": {
+    "vi": "BIẾN",
+    "en": "BUILDING",
+    "ja": "アイデアを"
+  },
+  "IDEAS INTO": {
+    "vi": "Ý TƯỞNG THÀNH",
+    "en": "IDEAS INTO",
+    "ja": "かたちに"
+  },
+  "REALITY.": {
+    "vi": "HIỆN THỰC.",
+    "en": "REALITY.",
+    "ja": "する。"
+  },
+  "Explore My World": {
+    "vi": "Khám phá hành trình",
+    "en": "Explore My World",
+    "ja": "私の歩みを見る"
+  },
+  "View Projects": {
+    "vi": "Xem dự án",
+    "en": "View Projects",
+    "ja": "プロジェクトを見る"
+  },
+  "Contact Me": {
+    "vi": "Liên hệ với tôi",
+    "en": "Contact Me",
+    "ja": "お問い合わせ"
+  },
+  "3rd Year": {
+    "vi": "Năm 3",
+    "en": "3rd Year",
+    "ja": "大学3年生"
+  },
+  "VKU IT Student": {
+    "vi": "Sinh viên CNTT VKU",
+    "en": "VKU IT Student",
+    "ja": "VKU 情報技術専攻"
+  },
+  "7 Projects": {
+    "vi": "7 dự án",
+    "en": "7 Projects",
+    "ja": "7つのプロジェクト"
+  },
+  "Selected Work": {
+    "vi": "Dự án chọn lọc",
+    "en": "Selected Work",
+    "ja": "主な制作物"
+  },
+  "N4 Level": {
+    "vi": "Trình độ N4",
+    "en": "N4 Level",
+    "ja": "N4レベル"
+  },
+  "Japanese Learner": {
+    "vi": "Đang học tiếng Nhật",
+    "en": "Japanese Learner",
+    "ja": "日本語を学習中"
+  },
+  "Scroll to discover more": {
+    "vi": "Cuộn để khám phá thêm",
+    "en": "Scroll to discover more",
+    "ja": "スクロールして詳しく見る"
+  },
+  "SCROLL TO EXPLORE": {
+    "vi": "CUỘN ĐỂ KHÁM PHÁ",
+    "en": "SCROLL TO EXPLORE",
+    "ja": "スクロールして見る"
+  },
+  "日本語": {
+    "vi": "日本語",
+    "en": "日本語",
+    "ja": "日本語"
+  },
+  "Linguistic Journey": {
+    "vi": "Hành trình ngôn ngữ",
+    "en": "Linguistic Journey",
+    "ja": "言語学習の歩み"
+  },
+  "Japanese · JLPT N4": {
+    "vi": "Tiếng Nhật · JLPT N4",
+    "en": "Japanese · JLPT N4",
+    "ja": "日本語・JLPT N4"
+  },
+  "Hành trình học tiếng Nhật kiên trì mở rộng góc nhìn văn hóa, kỷ luật bản thân và chuẩn bị hành trang hội nhập công nghệ quốc tế.": {
+    "vi": "Hành trình học tiếng Nhật kiên trì mở rộng góc nhìn văn hóa, kỷ luật bản thân và chuẩn bị hành trang hội nhập công nghệ quốc tế.",
+    "en": "Studying Japanese expands my cultural perspective, builds discipline and prepares me to connect with the international technology community.",
+    "ja": "日本語学習を通じて文化への理解を深め、継続力を養い、国際的な技術交流に備えています。"
+  },
+  "N4": {
+    "vi": "N4",
+    "en": "N4",
+    "ja": "N4"
+  },
+  "· STATUS": {
+    "vi": "· TRẠNG THÁI",
+    "en": "· STATUS",
+    "ja": "・学習状況"
+  },
+  "—": {
+    "vi": "—",
+    "en": "—",
+    "ja": "—"
+  },
+  "DAILY PROGRESSION IN ACTION": {
+    "vi": "TIẾN BỘ TỪNG NGÀY",
+    "en": "DAILY PROGRESSION IN ACTION",
+    "ja": "毎日の積み重ね"
+  },
+  "CLICK CARDS TO FLIP: MINDSET & KEY VOCABULARY": {
+    "vi": "LẬT THẺ: TƯ DUY & TỪ VỰNG",
+    "en": "CLICK CARDS TO FLIP: MINDSET & KEY VOCABULARY",
+    "ja": "カードをめくる：考え方と語彙"
+  },
+  "Tap to reveal meaning & sentence": {
+    "vi": "Bấm để xem nghĩa và ví dụ",
+    "en": "Tap to reveal meaning & sentence",
+    "ja": "タップして意味と例文を表示"
+  },
+  "Click to flip": {
+    "vi": "Bấm để lật",
+    "en": "Click to flip",
+    "ja": "タップしてめくる"
+  },
+  "Meaning (VI / EN):": {
+    "vi": "Ý nghĩa:",
+    "en": "Meaning:",
+    "ja": "意味："
+  },
+  "Example:": {
+    "vi": "Ví dụ:",
+    "en": "Example:",
+    "ja": "例文："
+  },
+  "Click to flip back": {
+    "vi": "Bấm để lật lại",
+    "en": "Click to flip back",
+    "ja": "タップして戻す"
+  },
+  "Kế hoạch & Lộ trình học tập tiếng Nhật": {
+    "vi": "Kế hoạch & Lộ trình học tập tiếng Nhật",
+    "en": "Japanese study plan & milestones",
+    "ja": "日本語学習の計画と目標"
+  },
+  "3D SPATIAL EXPLORATION · PAGODA ARCHITECTURE": {
+    "vi": "KHÁM PHÁ KHÔNG GIAN 3D · KIẾN TRÚC CHÙA THÁP",
+    "en": "3D SPATIAL EXPLORATION · PAGODA ARCHITECTURE",
+    "ja": "3D空間の探究・仏塔の建築"
+  },
+  "Khám phá Cấu trúc Chùa Tháp 3D": {
+    "vi": "Khám phá Cấu trúc Chùa Tháp 3D",
+    "en": "Explore pagoda architecture in 3D",
+    "ja": "仏塔の構造を3Dで見る"
+  },
+  "Trải nghiệm mô hình không gian 3D tái hiện cấu trúc kiến trúc chùa tháp — khám phá hình khối, đường nét và vẻ đẹp kiến trúc thông qua công nghệ dựng hình 3D tương tác.": {
+    "vi": "Trải nghiệm mô hình không gian 3D tái hiện cấu trúc kiến trúc chùa tháp — khám phá hình khối, đường nét và vẻ đẹp kiến trúc thông qua công nghệ dựng hình 3D tương tác.",
+    "en": "Explore the shapes, lines and architectural details of a pagoda through an interactive 3D model.",
+    "ja": "インタラクティブな3Dモデルを通じ、仏塔の形状や線、建築の美しさを体験できます。"
+  },
+  "INTERACTIVE 3D SCENE": {
+    "vi": "KHÔNG GIAN 3D TƯƠNG TÁC",
+    "en": "INTERACTIVE 3D SCENE",
+    "ja": "インタラクティブ3Dシーン"
+  },
+  "Pagoda Structure Scene": {
+    "vi": "Pagoda Structure Scene",
+    "en": "Pagoda Structure Scene",
+    "ja": "Pagoda Structure Scene"
+  },
+  "MODEL:": {
+    "vi": "MÔ HÌNH:",
+    "en": "MODEL:",
+    "ja": "モデル："
+  },
+  "by": {
+    "vi": "bởi",
+    "en": "by",
+    "ja": "作者"
+  },
+  "Nicholas-3D": {
+    "vi": "Nicholas-3D",
+    "en": "Nicholas-3D",
+    "ja": "Nicholas-3D"
+  },
+  "DRAG TO ROTATE · SCROLL TO ZOOM": {
+    "vi": "KÉO ĐỂ XOAY · CUỘN ĐỂ THU PHÓNG",
+    "en": "DRAG TO ROTATE · SCROLL TO ZOOM",
+    "ja": "ドラッグで回転・スクロールでズーム"
+  },
+  "View on Sketchfab": {
+    "vi": "Xem trên Sketchfab",
+    "en": "View on Sketchfab",
+    "ja": "Sketchfabで見る"
+  },
+  "Đóng chi tiết dự án": {
+    "vi": "Đóng chi tiết dự án",
+    "en": "Close project details",
+    "ja": "プロジェクト詳細を閉じる"
+  },
+  "Ảnh trước": {
+    "vi": "Ảnh trước",
+    "en": "Previous image",
+    "ja": "前の画像"
+  },
+  "/": {
+    "vi": "/",
+    "en": "/",
+    "ja": "/"
+  },
+  "Ảnh tiếp theo": {
+    "vi": "Ảnh tiếp theo",
+    "en": "Next image",
+    "ja": "次の画像"
+  },
+  "Chọn ảnh": {
+    "vi": "Chọn ảnh",
+    "en": "Choose an image",
+    "ja": "画像を選択"
+  },
+  "Chức năng chính": {
+    "vi": "Chức năng chính",
+    "en": "Key features",
+    "ja": "主な機能"
+  },
+  "Công nghệ & cách tổ chức": {
+    "vi": "Công nghệ & cách tổ chức",
+    "en": "Technology & architecture",
+    "ja": "技術と構成"
+  },
+  "Selected work": {
+    "vi": "Dự án chọn lọc",
+    "en": "Selected work",
+    "ja": "主な制作物"
+  },
+  "Dự án của tôi": {
+    "vi": "Dự án của tôi",
+    "en": "My projects",
+    "ja": "制作プロジェクト"
+  },
+  "Từ website giải trí, ứng dụng di động đến hệ thống Linux và AI trên thiết bị nhúng. Khám phá công nghệ, chức năng và những giao diện thực tế của từng dự án.": {
+    "vi": "Từ website giải trí, ứng dụng di động đến hệ thống Linux và AI trên thiết bị nhúng. Khám phá công nghệ, chức năng và những giao diện thực tế của từng dự án.",
+    "en": "From entertainment websites and mobile apps to Linux systems and embedded AI. Explore the technologies, features and real interfaces behind each project.",
+    "ja": "エンタメサイトやモバイルアプリからLinuxシステム、組み込みAIまで。各プロジェクトの技術、機能、実際の画面を紹介します。"
+  },
+  "DỰ ÁN": {
+    "vi": "DỰ ÁN",
+    "en": "PROJECTS",
+    "ja": "プロジェクト"
+  },
+  "WEB / MOBILE / SYSTEMS": {
+    "vi": "WEB / DI ĐỘNG / HỆ THỐNG",
+    "en": "WEB / MOBILE / SYSTEMS",
+    "ja": "WEB / モバイル / システム"
+  },
+  "ảnh demo": {
+    "vi": "ảnh demo",
+    "en": "demo images",
+    "ja": "デモ画像"
+  },
+  "GitHub": {
+    "vi": "GitHub",
+    "en": "GitHub",
+    "ja": "GitHub"
+  },
+  "All Stack": {
+    "vi": "Tất cả công nghệ",
+    "en": "All Stack",
+    "ja": "すべての技術"
+  },
+  "Languages": {
+    "vi": "Ngôn ngữ",
+    "en": "Languages",
+    "ja": "言語"
+  },
+  "Frontend & Mobile": {
+    "vi": "Giao diện & di động",
+    "en": "Frontend & Mobile",
+    "ja": "フロントエンド・モバイル"
+  },
+  "Backend": {
+    "vi": "Phía máy chủ",
+    "en": "Backend",
+    "ja": "バックエンド"
+  },
+  "Interests & Exploring": {
+    "vi": "Quan tâm & khám phá",
+    "en": "Interests & Exploring",
+    "ja": "関心と探究"
+  },
+  "Ecosystem & Tools": {
+    "vi": "Hệ sinh thái & công cụ",
+    "en": "Ecosystem & Tools",
+    "ja": "技術とツール"
+  },
+  "The Tech Universe": {
+    "vi": "Thế giới công nghệ",
+    "en": "The Tech Universe",
+    "ja": "技術の世界"
+  },
+  "Hệ sinh thái công nghệ được phân nhóm khoa học từ ngôn ngữ cốt lõi, công nghệ web & di động, kiến trúc backend đến các lĩnh vực đang tích cực tìm tòi khám phá.": {
+    "vi": "Hệ sinh thái công nghệ được phân nhóm khoa học từ ngôn ngữ cốt lõi, công nghệ web & di động, kiến trúc backend đến các lĩnh vực đang tích cực tìm tòi khám phá.",
+    "en": "My technology ecosystem spans programming languages, web and mobile development, backend architecture and areas I am exploring.",
+    "ja": "プログラミング言語、Web・モバイル開発、バックエンド設計、現在探究している分野を紹介します。"
+  },
+  "Details": {
+    "vi": "Chi tiết",
+    "en": "Details",
+    "ja": "詳細"
+  },
+  "Close modal": {
+    "vi": "Đóng cửa sổ",
+    "en": "Close modal",
+    "ja": "閉じる"
+  },
+  "✕": {
+    "vi": "✕",
+    "en": "✕",
+    "ja": "✕"
+  },
+  "Category:": {
+    "vi": "Phân loại:",
+    "en": "Category:",
+    "ja": "カテゴリ："
+  },
+  "// KEY COMPETENCIES & CONCEPTS": {
+    "vi": "// KIẾN THỨC & KỸ NĂNG CHÍNH",
+    "en": "// KEY COMPETENCIES & CONCEPTS",
+    "ja": "// 主な知識とスキル"
+  },
+  "SYNTAX & IMPLEMENTATION PATTERN": {
+    "vi": "CÚ PHÁP & MẪU TRIỂN KHAI",
+    "en": "SYNTAX & IMPLEMENTATION PATTERN",
+    "ja": "構文と実装例"
+  },
+  "Copied!": {
+    "vi": "Đã sao chép!",
+    "en": "Copied!",
+    "ja": "コピーしました"
+  },
+  "Copy Snippet": {
+    "vi": "Sao chép mã",
+    "en": "Copy Snippet",
+    "ja": "コードをコピー"
+  },
+  "IT Creative Developer": {
+    "vi": "Lập trình viên sáng tạo",
+    "en": "IT Creative Developer",
+    "ja": "クリエイティブ開発者"
+  },
+  "Trần Văn Gia Bảo": {
+    "vi": "Trần Văn Gia Bảo",
+    "en": "Trần Văn Gia Bảo",
+    "ja": "Trần Văn Gia Bảo"
+  },
+  "Creative Developer & Software Engineer": {
+    "vi": "Lập trình viên sáng tạo & kỹ sư phần mềm",
+    "en": "Creative Developer & Software Engineer",
+    "ja": "クリエイティブ開発者・ソフトウェアエンジニア"
+  },
+  "Sinh viên năm 3": {
+    "vi": "Sinh viên năm 3",
+    "en": "Third-year student",
+    "ja": "大学3年生"
+  },
+  "Trường Đại học Công nghệ Thông tin và Truyền thông Việt Hàn (VKU)": {
+    "vi": "Trường Đại học Công nghệ Thông tin và Truyền thông Việt Hàn (VKU)",
+    "en": "Vietnam–Korea University of Information and Communication Technology (VKU)",
+    "ja": "越韓情報通信技術大学（VKU）"
+  },
+  "Da Nang, Vietnam": {
+    "vi": "Đà Nẵng, Việt Nam",
+    "en": "Da Nang, Vietnam",
+    "ja": "ベトナム・ダナン"
+  },
+  "Đang học trình độ JLPT N4 (Currently Learning)": {
+    "vi": "Đang học trình độ JLPT N4",
+    "en": "Currently studying toward JLPT N4",
+    "ja": "JLPT N4を目指して学習中"
+  },
+  "BUILDING IDEAS INTO REALITY.": {
+    "vi": "BIẾN Ý TƯỞNG THÀNH HIỆN THỰC.",
+    "en": "BUILDING IDEAS INTO REALITY.",
+    "ja": "アイデアをかたちに。"
+  },
+  "Software Developer in Progress. Exploring Code, Creativity & Interactive Experiences.": {
+    "vi": "Đang trên hành trình trở thành lập trình viên. Khám phá mã nguồn, sáng tạo và trải nghiệm tương tác.",
+    "en": "Software Developer in Progress. Exploring Code, Creativity & Interactive Experiences.",
+    "ja": "開発者として成長中。コード、創造性、インタラクティブな体験を探究しています。"
+  },
+  "VKU STUDENT · 3RD YEAR · CREATIVE DEVELOPER": {
+    "vi": "SINH VIÊN VKU · NĂM 3 · LẬP TRÌNH VIÊN SÁNG TẠO",
+    "en": "VKU STUDENT · 3RD YEAR · CREATIVE DEVELOPER",
+    "ja": "VKU大学3年生・クリエイティブ開発者"
+  },
+  "Tôi là sinh viên năm 3 tại VKU, yêu thích phát triển phần mềm và xây dựng những sản phẩm có khả năng giải quyết các vấn đề thực tế. Tôi quan tâm đến hệ sinh thái JavaScript/TypeScript, phát triển ứng dụng đa nền tảng và những trải nghiệm kết hợp giữa phần mềm với phần cứng.": {
+    "vi": "Tôi là sinh viên năm 3 tại VKU, yêu thích phát triển phần mềm và xây dựng những sản phẩm có khả năng giải quyết các vấn đề thực tế. Tôi quan tâm đến hệ sinh thái JavaScript/TypeScript, phát triển ứng dụng đa nền tảng và những trải nghiệm kết hợp giữa phần mềm với phần cứng.",
+    "en": "I'm a third-year IT student at VKU who enjoys building software that solves real problems. My interests include JavaScript/TypeScript, cross-platform apps and experiences that connect software with hardware.",
+    "ja": "VKUの情報技術専攻の3年生です。実際の課題を解決するソフトウェアづくりが好きです。JavaScript/TypeScript、クロスプラットフォームアプリ、ソフトウェアとハードウェアをつなぐ体験に関心があります。"
+  },
+  "Với niềm đam mê khám phá công nghệ mới, tôi tập trung vào việc làm chủ nền tảng lập trình từ tư duy thuật toán với Java đến xây dựng ứng dụng hiện đại với hệ sinh thái TypeScript/JavaScript.": {
+    "vi": "Với niềm đam mê khám phá công nghệ mới, tôi tập trung vào việc làm chủ nền tảng lập trình từ tư duy thuật toán với Java đến xây dựng ứng dụng hiện đại với hệ sinh thái TypeScript/JavaScript.",
+    "en": "I enjoy exploring new technology, from algorithms in Java to modern applications in the TypeScript/JavaScript ecosystem.",
+    "ja": "JavaによるアルゴリズムからTypeScript/JavaScriptを使う現代的なアプリまで、新しい技術を学びながら基礎を磨いています。"
+  },
+  "Đối với tôi, lập trình không chỉ là viết các dòng mã logic, mà là nghệ thuật biến các ý tưởng kỹ thuật thành những giải pháp phục vụ con người — từ ứng dụng di động, hệ thống web quy mô đến những tương tác phần cứng thực tế.": {
+    "vi": "Đối với tôi, lập trình không chỉ là viết các dòng mã logic, mà là nghệ thuật biến các ý tưởng kỹ thuật thành những giải pháp phục vụ con người — từ ứng dụng di động, hệ thống web quy mô đến những tương tác phần cứng thực tế.",
+    "en": "For me, programming turns technical ideas into useful solutions, from mobile apps and web systems to practical hardware interactions.",
+    "ja": "私にとってプログラミングは、技術のアイデアを役立つ形にすることです。モバイルアプリやWebシステムから、実際の機器との連携まで取り組んでいます。"
+  },
+  "Bên cạnh việc phát triển chuyên môn kỹ thuật tại VKU, tôi đang trau dồi tiếng Nhật với mục tiêu chinh phục chứng chỉ JLPT N4 để mở rộng cơ hội học hỏi và kết nối quốc tế.": {
+    "vi": "Bên cạnh việc phát triển chuyên môn kỹ thuật tại VKU, tôi đang trau dồi tiếng Nhật với mục tiêu chinh phục chứng chỉ JLPT N4 để mở rộng cơ hội học hỏi và kết nối quốc tế.",
+    "en": "Alongside my technical studies at VKU, I'm working toward JLPT N4 to broaden my learning and international connections.",
+    "ja": "VKUで専門技術を学びながら、学びと国際交流の機会を広げるためJLPT N4を目指しています。"
+  },
+  "LinkedIn": {
+    "vi": "LinkedIn",
+    "en": "LinkedIn",
+    "ja": "LinkedIn"
+  },
+  "Email": {
+    "vi": "Email",
+    "en": "Email",
+    "ja": "メール"
+  },
+  "Java": {
+    "vi": "Java",
+    "en": "Java",
+    "ja": "Java"
+  },
+  "languages": {
+    "vi": "Ngôn ngữ",
+    "en": "Languages",
+    "ja": "言語"
+  },
+  "Core Language": {
+    "vi": "Ngôn ngữ cốt lõi",
+    "en": "Core Language",
+    "ja": "主要言語"
+  },
+  "Lập trình hướng đối tượng vững chắc, tư duy cấu trúc dữ liệu và giải thuật, phát triển ứng dụng nền tảng.": {
+    "vi": "Lập trình hướng đối tượng vững chắc, tư duy cấu trúc dữ liệu và giải thuật, phát triển ứng dụng nền tảng.",
+    "en": "A foundation in object-oriented programming, data structures, algorithms and application development.",
+    "ja": "オブジェクト指向、データ構造、アルゴリズム、アプリ開発の基礎。"
+  },
+  "Object-Oriented Programming (OOP)": {
+    "vi": "Lập trình hướng đối tượng (OOP)",
+    "en": "Object-Oriented Programming (OOP)",
+    "ja": "オブジェクト指向プログラミング（OOP）"
+  },
+  "Data Structures & Algorithms": {
+    "vi": "Cấu trúc dữ liệu & giải thuật",
+    "en": "Data Structures & Algorithms",
+    "ja": "データ構造とアルゴリズム"
+  },
+  "Design Patterns": {
+    "vi": "Mẫu thiết kế",
+    "en": "Design Patterns",
+    "ja": "デザインパターン"
+  },
+  "Multi-threading Foundations": {
+    "vi": "Nền tảng đa luồng",
+    "en": "Multi-threading Foundations",
+    "ja": "マルチスレッドの基礎"
+  },
+  "TypeScript": {
+    "vi": "TypeScript",
+    "en": "TypeScript",
+    "ja": "TypeScript"
+  },
+  "Type-Safe Modern Web": {
+    "vi": "Web hiện đại với kiểu dữ liệu an toàn",
+    "en": "Type-Safe Modern Web",
+    "ja": "型安全なモダンWeb"
+  },
+  "Xây dựng ứng dụng web và backend quy mô lớn với type-safety, generics, và khả năng mở rộng vượt trội.": {
+    "vi": "Xây dựng ứng dụng web và backend quy mô lớn với type-safety, generics, và khả năng mở rộng vượt trội.",
+    "en": "Building web and backend applications with type safety, generics and scalable structures.",
+    "ja": "型安全性、ジェネリクス、拡張しやすい構成を使ったWeb・バックエンド開発。"
+  },
+  "Strict Static Typing": {
+    "vi": "Kiểu dữ liệu tĩnh nghiêm ngặt",
+    "en": "Strict Static Typing",
+    "ja": "厳密な静的型付け"
+  },
+  "Generics & Utility Types": {
+    "vi": "Generics & kiểu tiện ích",
+    "en": "Generics & Utility Types",
+    "ja": "ジェネリクスとユーティリティ型"
+  },
+  "Interface & Type Architecture": {
+    "vi": "Kiến trúc interface & type",
+    "en": "Interface & Type Architecture",
+    "ja": "インターフェースと型の設計"
+  },
+  "Modern ECMAScript Standards": {
+    "vi": "Chuẩn ECMAScript hiện đại",
+    "en": "Modern ECMAScript Standards",
+    "ja": "最新のECMAScript標準"
+  },
+  "JavaScript": {
+    "vi": "JavaScript",
+    "en": "JavaScript",
+    "ja": "JavaScript"
+  },
+  "Dynamic Ecosystem": {
+    "vi": "Hệ sinh thái linh hoạt",
+    "en": "Dynamic Ecosystem",
+    "ja": "柔軟なエコシステム"
+  },
+  "Thành thạo ES6+, asynchronous programming (Promises, async/await), DOM manipulation và Web APIs.": {
+    "vi": "Thành thạo ES6+, asynchronous programming (Promises, async/await), DOM manipulation và Web APIs.",
+    "en": "Working with ES6+, asynchronous programming, Promises, async/await, DOM manipulation and Web APIs.",
+    "ja": "ES6+、Promises、async/awaitなどの非同期処理、DOM操作、Web APIを活用。"
+  },
+  "Asynchronous Event Loop": {
+    "vi": "Vòng lặp sự kiện bất đồng bộ",
+    "en": "Asynchronous Event Loop",
+    "ja": "非同期イベントループ"
+  },
+  "ESNext Features & Modules": {
+    "vi": "Tính năng & module ESNext",
+    "en": "ESNext Features & Modules",
+    "ja": "ESNextの機能とモジュール"
+  },
+  "Functional Programming Patterns": {
+    "vi": "Mẫu lập trình hàm",
+    "en": "Functional Programming Patterns",
+    "ja": "関数型プログラミングのパターン"
+  },
+  "DOM & Browser APIs": {
+    "vi": "DOM & API trình duyệt",
+    "en": "DOM & Browser APIs",
+    "ja": "DOMとブラウザーAPI"
+  },
+  "React.js": {
+    "vi": "React.js",
+    "en": "React.js",
+    "ja": "React.js"
+  },
+  "frontend_mobile": {
+    "vi": "frontend_mobile",
+    "en": "frontend_mobile",
+    "ja": "frontend_mobile"
+  },
+  "Modern UI Architecture": {
+    "vi": "Kiến trúc giao diện hiện đại",
+    "en": "Modern UI Architecture",
+    "ja": "モダンなUI設計"
+  },
+  "Xây dựng giao diện tương tác tốc độ cao, component-driven design, hooks tùy chỉnh và quản lý state hiệu quả.": {
+    "vi": "Xây dựng giao diện tương tác tốc độ cao, component-driven design, hooks tùy chỉnh và quản lý state hiệu quả.",
+    "en": "Building interactive interfaces with reusable components, custom hooks and effective state management.",
+    "ja": "再利用可能なコンポーネント、カスタムフック、状態管理による対話的なUI開発。"
+  },
+  "React 19 & Custom Hooks": {
+    "vi": "React 19 & hooks tùy chỉnh",
+    "en": "React 19 & Custom Hooks",
+    "ja": "React 19とカスタムフック"
+  },
+  "Component Lifecycle & Optimization": {
+    "vi": "Vòng đời & tối ưu component",
+    "en": "Component Lifecycle & Optimization",
+    "ja": "コンポーネントのライフサイクルと最適化"
+  },
+  "State Architecture": {
+    "vi": "Kiến trúc quản lý trạng thái",
+    "en": "State Architecture",
+    "ja": "状態管理の設計"
+  },
+  "Modern CSS & Tailwind Integration": {
+    "vi": "CSS hiện đại & tích hợp Tailwind",
+    "en": "Modern CSS & Tailwind Integration",
+    "ja": "モダンCSSとTailwind連携"
+  },
+  "Expo": {
+    "vi": "Expo",
+    "en": "Expo",
+    "ja": "Expo"
+  },
+  "Cross-Platform Mobile": {
+    "vi": "Di động đa nền tảng",
+    "en": "Cross-Platform Mobile",
+    "ja": "クロスプラットフォームのモバイル開発"
+  },
+  "Phát triển ứng dụng di động đa nền tảng iOS & Android với React Native, router hiện đại và native device modules.": {
+    "vi": "Phát triển ứng dụng di động đa nền tảng iOS & Android với React Native, router hiện đại và native device modules.",
+    "en": "Developing iOS and Android apps with React Native, modern routing and native device modules.",
+    "ja": "React Native、ルーティング、ネイティブモジュールを活用したiOS・Androidアプリ開発。"
+  },
+  "Expo Router & Navigation": {
+    "vi": "Expo Router & điều hướng",
+    "en": "Expo Router & Navigation",
+    "ja": "Expo Routerと画面遷移"
+  },
+  "Native Device APIs & Sensors": {
+    "vi": "API thiết bị & cảm biến",
+    "en": "Native Device APIs & Sensors",
+    "ja": "デバイスAPIとセンサー"
+  },
+  "Cross-Platform UI Consistency": {
+    "vi": "Giao diện nhất quán đa nền tảng",
+    "en": "Cross-Platform UI Consistency",
+    "ja": "プラットフォーム間で一貫したUI"
+  },
+  "Over-The-Air Fast Iteration": {
+    "vi": "Cập nhật nhanh qua mạng",
+    "en": "Over-The-Air Fast Iteration",
+    "ja": "OTA更新による迅速な改善"
+  },
+  "Node.js": {
+    "vi": "Node.js",
+    "en": "Node.js",
+    "ja": "Node.js"
+  },
+  "backend": {
+    "vi": "Phía máy chủ",
+    "en": "Backend",
+    "ja": "バックエンド"
+  },
+  "Runtime & Microservices": {
+    "vi": "Môi trường chạy & microservices",
+    "en": "Runtime & Microservices",
+    "ja": "ランタイムとマイクロサービス"
+  },
+  "Xây dựng RESTful APIs, xử lý I/O non-blocking tốc độ cao, WebSocket real-time communication.": {
+    "vi": "Xây dựng RESTful APIs, xử lý I/O non-blocking tốc độ cao, WebSocket real-time communication.",
+    "en": "Building REST APIs, non-blocking I/O and real-time WebSocket communication.",
+    "ja": "REST API、ノンブロッキングI/O、WebSocketによるリアルタイム通信の構築。"
+  },
+  "Non-blocking Event-driven I/O": {
+    "vi": "I/O hướng sự kiện không chặn",
+    "en": "Non-blocking Event-driven I/O",
+    "ja": "イベント駆動のノンブロッキングI/O"
+  },
+  "REST API & Microservice Patterns": {
+    "vi": "Mẫu REST API & microservice",
+    "en": "REST API & Microservice Patterns",
+    "ja": "REST APIとマイクロサービスのパターン"
+  },
+  "WebSocket Real-time Streams": {
+    "vi": "Luồng realtime WebSocket",
+    "en": "WebSocket Real-time Streams",
+    "ja": "WebSocketのリアルタイムストリーム"
+  },
+  "File & Stream Processing": {
+    "vi": "Xử lý tệp & luồng dữ liệu",
+    "en": "File & Stream Processing",
+    "ja": "ファイルとストリーム処理"
+  },
+  "NestJS": {
+    "vi": "NestJS",
+    "en": "NestJS",
+    "ja": "NestJS"
+  },
+  "Enterprise Architecture": {
+    "vi": "Kiến trúc doanh nghiệp",
+    "en": "Enterprise Architecture",
+    "ja": "エンタープライズ設計"
+  },
+  "Phát triển hệ thống backend theo mô hình module hóa chặt chẽ, Dependency Injection, decorators và kiến trúc controller-service.": {
+    "vi": "Phát triển hệ thống backend theo mô hình module hóa chặt chẽ, Dependency Injection, decorators và kiến trúc controller-service.",
+    "en": "Developing modular backends with dependency injection, decorators and controller-service architecture.",
+    "ja": "DI、デコレーター、コントローラーとサービスの分離によるモジュール型バックエンド開発。"
+  },
+  "Modular Architecture & DI": {
+    "vi": "Kiến trúc module & DI",
+    "en": "Modular Architecture & DI",
+    "ja": "モジュール設計とDI"
+  },
+  "DTOs & Class Validation": {
+    "vi": "DTO & xác thực dữ liệu",
+    "en": "DTOs & Class Validation",
+    "ja": "DTOとデータ検証"
+  },
+  "Guards, Interceptors & Pipes": {
+    "vi": "Guards, Interceptors & Pipes",
+    "en": "Guards, Interceptors & Pipes",
+    "ja": "ガード・インターセプター・パイプ"
+  },
+  "Scalable Enterprise Structure": {
+    "vi": "Kiến trúc mở rộng cho doanh nghiệp",
+    "en": "Scalable Enterprise Structure",
+    "ja": "拡張可能なエンタープライズ構成"
+  },
+  "Three.js / WebGL": {
+    "vi": "Three.js / WebGL",
+    "en": "Three.js / WebGL",
+    "ja": "Three.js / WebGL"
+  },
+  "exploring": {
+    "vi": "Đang khám phá",
+    "en": "Exploring",
+    "ja": "探究中"
+  },
+  "Interest & Exploration": {
+    "vi": "Quan tâm & tìm hiểu",
+    "en": "Interest & Exploration",
+    "ja": "関心と学習"
+  },
+  "Đang tìm hiểu và ứng dụng kết xuất đồ họa 3D tương tác trên trình duyệt, shader ánh sáng và camera math.": {
+    "vi": "Đang tìm hiểu và ứng dụng kết xuất đồ họa 3D tương tác trên trình duyệt, shader ánh sáng và camera math.",
+    "en": "Exploring interactive browser-based 3D rendering, lighting shaders and camera mathematics.",
+    "ja": "ブラウザー上のインタラクティブ3D、ライティングシェーダー、カメラの数学を学習中。"
+  },
+  "3D Geometric Modeling": {
+    "vi": "Mô hình hóa hình học 3D",
+    "en": "3D Geometric Modeling",
+    "ja": "3D形状モデリング"
+  },
+  "PBR Materials & Lighting": {
+    "vi": "Vật liệu PBR & ánh sáng",
+    "en": "PBR Materials & Lighting",
+    "ja": "PBRマテリアルとライティング"
+  },
+  "React Three Fiber & Drei": {
+    "vi": "React Three Fiber & Drei",
+    "en": "React Three Fiber & Drei",
+    "ja": "React Three Fiber & Drei"
+  },
+  "Camera Rigging & Parallax": {
+    "vi": "Thiết lập camera & thị sai",
+    "en": "Camera Rigging & Parallax",
+    "ja": "カメラ制御とパララックス"
+  },
+  "Raspberry Pi": {
+    "vi": "Raspberry Pi",
+    "en": "Raspberry Pi",
+    "ja": "Raspberry Pi"
+  },
+  "Hardware & IoT Exploration": {
+    "vi": "Khám phá phần cứng & IoT",
+    "en": "Hardware & IoT Exploration",
+    "ja": "ハードウェアとIoTの探究"
+  },
+  "Khám phá giao tiếp phần cứng qua GPIO, tích hợp cảm biến, xử lý âm thanh/giọng nói và điều khiển robot bàn.": {
+    "vi": "Khám phá giao tiếp phần cứng qua GPIO, tích hợp cảm biến, xử lý âm thanh/giọng nói và điều khiển robot bàn.",
+    "en": "Exploring GPIO, sensors, audio and speech processing, and desktop robot control.",
+    "ja": "GPIO、センサー、音声処理、デスクトップロボットの制御を探究。"
+  },
+  "Raspberry Pi OS & Linux CLI": {
+    "vi": "Raspberry Pi OS & dòng lệnh Linux",
+    "en": "Raspberry Pi OS & Linux CLI",
+    "ja": "Raspberry Pi OSとLinux CLI"
+  },
+  "GPIO Sensor & Actuator Control": {
+    "vi": "Điều khiển cảm biến & cơ cấu GPIO",
+    "en": "GPIO Sensor & Actuator Control",
+    "ja": "GPIOセンサーとアクチュエーター制御"
+  },
+  "Audio Input/Output Pipelines": {
+    "vi": "Luồng thu & phát âm thanh",
+    "en": "Audio Input/Output Pipelines",
+    "ja": "音声入出力パイプライン"
+  },
+  "Hardware-Software Bridging": {
+    "vi": "Kết nối phần cứng và phần mềm",
+    "en": "Hardware-Software Bridging",
+    "ja": "ハードウェアとソフトウェアの連携"
+  },
+  "Interactive 3D Web": {
+    "vi": "Web 3D tương tác",
+    "en": "Interactive 3D Web",
+    "ja": "インタラクティブ3D Web"
+  },
+  "Creative Tech Passion": {
+    "vi": "Đam mê công nghệ sáng tạo",
+    "en": "Creative Tech Passion",
+    "ja": "クリエイティブ技術への関心"
+  },
+  "Khám phá thế giới creative coding, kết hợp GSAP ScrollTrigger và WebGL để mang lại trải nghiệm số điện ảnh.": {
+    "vi": "Khám phá thế giới creative coding, kết hợp GSAP ScrollTrigger và WebGL để mang lại trải nghiệm số điện ảnh.",
+    "en": "Combining creative coding, GSAP ScrollTrigger and WebGL to create cinematic digital experiences.",
+    "ja": "クリエイティブコーディング、GSAP ScrollTrigger、WebGLを組み合わせ、映像的なデジタル体験を探究。"
+  },
+  "Kinetic Motion Design": {
+    "vi": "Thiết kế chuyển động",
+    "en": "Kinetic Motion Design",
+    "ja": "モーションデザイン"
+  },
+  "GSAP ScrollTrigger Staggering": {
+    "vi": "Hiệu ứng tuần tự GSAP ScrollTrigger",
+    "en": "GSAP ScrollTrigger Staggering",
+    "ja": "GSAP ScrollTriggerによる段階的アニメーション"
+  },
+  "Smooth Physics Scroll (Lenis)": {
+    "vi": "Cuộn mượt với Lenis",
+    "en": "Smooth Physics Scroll (Lenis)",
+    "ja": "Lenisによる滑らかなスクロール"
+  },
+  "Micro-interactions & Immersive UI": {
+    "vi": "Tương tác nhỏ & giao diện nhập vai",
+    "en": "Micro-interactions & Immersive UI",
+    "ja": "マイクロインタラクションと没入型UI"
+  },
+  "Cuộc Thi Thiết Kế Web 2025": {
+    "vi": "Cuộc Thi Thiết Kế Web 2025",
+    "en": "Web Design Competition 2025",
+    "ja": "Webデザインコンテスト2025"
+  },
+  "Web Engineering & Creative UI/UX": {
+    "vi": "Kỹ thuật Web & UI/UX sáng tạo",
+    "en": "Web Engineering & Creative UI/UX",
+    "ja": "Web開発とクリエイティブUI/UX"
+  },
+  "Tham gia thi đấu (Participated)": {
+    "vi": "Đã tham gia",
+    "en": "Participated",
+    "ja": "参加"
+  },
+  "Tham gia cuộc thi Thiết kế Web năm 2025 với mục tiêu thử thách kỹ năng lập trình frontend, tư duy thẩm mỹ giao diện và tối ưu trải nghiệm tương tác số hiện đại.": {
+    "vi": "Tham gia cuộc thi Thiết kế Web năm 2025 với mục tiêu thử thách kỹ năng lập trình frontend, tư duy thẩm mỹ giao diện và tối ưu trải nghiệm tương tác số hiện đại.",
+    "en": "Participated in the 2025 Web Design Competition to challenge my frontend, visual design and interactive interface skills.",
+    "ja": "2025年のWebデザインコンテストに参加し、フロントエンド、ビジュアルデザイン、インタラクティブUIのスキルを試しました。"
+  },
+  "Thử thách xây dựng sản phẩm web hoàn chỉnh dưới áp lực thời gian.": {
+    "vi": "Thử thách xây dựng sản phẩm web hoàn chỉnh dưới áp lực thời gian.",
+    "en": "Building a complete website under time pressure.",
+    "ja": "限られた時間の中でWebサイトを制作。"
+  },
+  "Áp dụng các chuẩn thiết kế hiện đại, typography phân cấp và tối ưu hiệu năng trang web.": {
+    "vi": "Áp dụng các chuẩn thiết kế hiện đại, typography phân cấp và tối ưu hiệu năng trang web.",
+    "en": "Applying modern design standards, typography hierarchy and web performance techniques.",
+    "ja": "モダンなデザイン、文字の階層、Webパフォーマンスの知識を実践。"
+  },
+  "Giao lưu và học hỏi từ các đội thi sinh viên công nghệ thông tin xuất sắc.": {
+    "vi": "Giao lưu và học hỏi từ các đội thi sinh viên công nghệ thông tin xuất sắc.",
+    "en": "Connecting with and learning from other IT student teams.",
+    "ja": "他の情報技術専攻の学生チームと交流し、学び合う。"
+  },
+  "Vị trí bổ sung hình ảnh đội thi, giấy chứng nhận hoặc kỷ niệm chương tham gia cuộc thi.": {
+    "vi": "Vị trí bổ sung hình ảnh đội thi, giấy chứng nhận hoặc kỷ niệm chương tham gia cuộc thi.",
+    "en": "Space for team photos, certificates or competition memorabilia.",
+    "ja": "チーム写真、参加証明書、記念品を掲載するスペース。"
+  },
+  "Cuộc Thi Robocar 2026": {
+    "vi": "Cuộc Thi Robocar 2026",
+    "en": "Robocar Competition 2026",
+    "ja": "Robocarコンテスト2026"
+  },
+  "Robotics & Autonomous Vehicle": {
+    "vi": "Robot & xe tự hành",
+    "en": "Robotics & Autonomous Vehicle",
+    "ja": "ロボットと自律走行車"
+  },
+  "Tham gia thi đấu (Upcoming / In Preparation)": {
+    "vi": "Sắp tham gia / Đang chuẩn bị",
+    "en": "Upcoming / In preparation",
+    "ja": "参加準備中"
+  },
+  "Tham gia cuộc thi Robocar năm 2026, khám phá thế giới điều khiển xe tự hành, lập trình thuật toán dò đường, xử lý cảm biến và tối ưu hóa tốc độ trên sa hình.": {
+    "vi": "Tham gia cuộc thi Robocar năm 2026, khám phá thế giới điều khiển xe tự hành, lập trình thuật toán dò đường, xử lý cảm biến và tối ưu hóa tốc độ trên sa hình.",
+    "en": "Preparing for Robocar 2026, exploring autonomous control, line-following algorithms, sensors and race-track speed optimization.",
+    "ja": "Robocar 2026に向けて、自律制御、ライントレース、センサー処理、走行速度の最適化を学んでいます。"
+  },
+  "Tìm hiểu thuật toán xử lý tín hiệu cảm biến quang và cảm biến khoảng cách.": {
+    "vi": "Tìm hiểu thuật toán xử lý tín hiệu cảm biến quang và cảm biến khoảng cách.",
+    "en": "Learning optical and distance sensor signal processing.",
+    "ja": "光学センサーと距離センサーの信号処理を学習。"
+  },
+  "Điều khiển động cơ DC/Servo và tối ưu hóa thuật toán PID cân bằng xe.": {
+    "vi": "Điều khiển động cơ DC/Servo và tối ưu hóa thuật toán PID cân bằng xe.",
+    "en": "Controlling DC/servo motors and tuning PID control for the vehicle.",
+    "ja": "DC・サーボモーターの制御とPID調整。"
+  },
+  "Làm việc nhóm và giải quyết sự cố phần cứng - phần mềm trực tiếp tại đường đua.": {
+    "vi": "Làm việc nhóm và giải quyết sự cố phần cứng - phần mềm trực tiếp tại đường đua.",
+    "en": "Teamwork and on-track hardware/software troubleshooting.",
+    "ja": "チームでの協力と、走行中のハードウェア・ソフトウェアの問題解決。"
+  },
+  "Vị trí cập nhật tiến độ chế tạo xe, kết quả các vòng đua và hình ảnh robot thực tế.": {
+    "vi": "Vị trí cập nhật tiến độ chế tạo xe, kết quả các vòng đua và hình ảnh robot thực tế.",
+    "en": "Space for build progress, competition results and robot photos.",
+    "ja": "製作の進捗、競技結果、実機写真を掲載するスペース。"
+  },
+  "Đang học trình độ JLPT N4": {
+    "vi": "Đang học trình độ JLPT N4",
+    "en": "Studying toward JLPT N4",
+    "ja": "JLPT N4を目指して学習中"
+  },
+  "Currently Learning & Building Foundations": {
+    "vi": "Đang học & củng cố nền tảng",
+    "en": "Currently Learning & Building Foundations",
+    "ja": "基礎を固めながら学習中"
+  },
+  "Học tiếng Nhật là hành trình rèn luyện tính kiên trì và mở rộng góc nhìn văn hóa, công nghệ. Hiện tại tôi đang tập trung ôn luyện ngữ pháp, Kanji và hội thoại trình độ JLPT N4.": {
+    "vi": "Học tiếng Nhật là hành trình rèn luyện tính kiên trì và mở rộng góc nhìn văn hóa, công nghệ. Hiện tại tôi đang tập trung ôn luyện ngữ pháp, Kanji và hội thoại trình độ JLPT N4.",
+    "en": "Studying Japanese builds persistence and broadens my view of culture and technology. I currently focus on N4 grammar, Kanji and everyday conversation.",
+    "ja": "日本語学習を通じて継続力を養い、文化や技術への視野を広げています。現在はN4の文法、漢字、日常会話を中心に学んでいます。"
+  },
+  "Thử thách, thách thức bản thân": {
+    "vi": "Thử thách, thách thức bản thân",
+    "en": "Challenge / Attempt",
+    "ja": "自分に挑むこと"
+  },
+  "Challenge / Attempt": {
+    "vi": "Thử thách / Nỗ lực",
+    "en": "Challenge / Attempt",
+    "ja": "挑戦すること"
+  },
+  "Tôi thích thử thách bản thân với các công nghệ mới.": {
+    "vi": "Tôi thích thử thách bản thân với các công nghệ mới.",
+    "en": "I enjoy challenging myself with new technologies.",
+    "ja": "新しい技術に挑戦することが好きです。"
+  },
+  "Mindset": {
+    "vi": "Tư duy",
+    "en": "Mindset",
+    "ja": "考え方"
+  },
+  "Khám phá, tìm tòi sâu sắc": {
+    "vi": "Khám phá, tìm tòi sâu sắc",
+    "en": "Exploration / Inquiry",
+    "ja": "深く調べ、学ぶこと"
+  },
+  "Exploration / Inquiry": {
+    "vi": "Khám phá / Tìm tòi",
+    "en": "Exploration / Inquiry",
+    "ja": "探究すること"
+  },
+  "Tôi luôn tìm tòi sâu sắc cơ chế hoạt động của code.": {
+    "vi": "Tôi luôn tìm tòi sâu sắc cơ chế hoạt động của code.",
+    "en": "I explore how code works in depth.",
+    "ja": "コードの仕組みを深く探究します。"
+  },
+  "Learning": {
+    "vi": "Học tập",
+    "en": "Learning",
+    "ja": "学習"
+  },
+  "Sáng tạo ra điều mới": {
+    "vi": "Sáng tạo ra điều mới",
+    "en": "Creation / Innovation",
+    "ja": "新しいものを生み出すこと"
+  },
+  "Creation / Innovation": {
+    "vi": "Sáng tạo / Đổi mới",
+    "en": "Creation / Innovation",
+    "ja": "創造すること"
+  },
+  "Tôi muốn sáng tạo ra những ứng dụng hữu ích.": {
+    "vi": "Tôi muốn sáng tạo ra những ứng dụng hữu ích.",
+    "en": "I want to create useful applications.",
+    "ja": "便利なアプリケーションを創造したいです。"
+  },
+  "Engineering": {
+    "vi": "Kỹ thuật",
+    "en": "Engineering",
+    "ja": "技術"
+  },
+  "Sự kiên trì, liên tục": {
+    "vi": "Sự kiên trì, liên tục",
+    "en": "Continuity / Persistence",
+    "ja": "続けること"
+  },
+  "Continuity / Persistence": {
+    "vi": "Kiên trì / Liên tục",
+    "en": "Continuity / Persistence",
+    "ja": "継続すること"
+  },
+  "Kiên trì tạo nên sức mạnh, tôi viết code mỗi ngày.": {
+    "vi": "Kiên trì tạo nên sức mạnh, tôi viết code mỗi ngày.",
+    "en": "Persistence builds strength. I write code every day.",
+    "ja": "継続は力なり、毎日コードを書きます。"
+  },
+  "Habit": {
+    "vi": "Thói quen",
+    "en": "Habit",
+    "ja": "習慣"
+  },
+  "Hoàn thành nền tảng": {
+    "vi": "Hoàn thành nền tảng",
+    "en": "Foundations completed",
+    "ja": "基礎学習を完了"
+  },
+  "Nắm vững bảng chữ cái Hiragana, Katakana, ~100 chữ Kanji cơ bản và các mẫu câu giao tiếp căn bản.": {
+    "vi": "Nắm vững bảng chữ cái Hiragana, Katakana, ~100 chữ Kanji cơ bản và các mẫu câu giao tiếp căn bản.",
+    "en": "Learning Hiragana, Katakana, around 100 basic Kanji and fundamental conversation patterns.",
+    "ja": "ひらがな、カタカナ、約100の基礎漢字、基本的な会話表現を学習。"
+  },
+  "Đang tích cực ôn luyện": {
+    "vi": "Đang tích cực ôn luyện",
+    "en": "Actively studying",
+    "ja": "学習に取り組んでいます"
+  },
+  "Mở rộng ~300 chữ Kanji, các cấu trúc ngữ pháp điều kiện, mệnh đề quan hệ và giao tiếp thường nhật.": {
+    "vi": "Mở rộng ~300 chữ Kanji, các cấu trúc ngữ pháp điều kiện, mệnh đề quan hệ và giao tiếp thường nhật.",
+    "en": "Expanding to around 300 Kanji, conditional grammar, relative clauses and everyday conversation.",
+    "ja": "約300の漢字、条件表現、関係節、日常会話へ学習を広げています。"
+  },
+  "Mục tiêu tương lai": {
+    "vi": "Mục tiêu tương lai",
+    "en": "Future goal",
+    "ja": "今後の目標"
+  },
+  "Kế hoạch tiếp theo nhằm đọc hiểu tài liệu kỹ thuật và giao tiếp công việc chuyên nghiệp.": {
+    "vi": "Kế hoạch tiếp theo nhằm đọc hiểu tài liệu kỹ thuật và giao tiếp công việc chuyên nghiệp.",
+    "en": "Next steps toward reading technical materials and communicating professionally.",
+    "ja": "技術文書の読解と仕事でのコミュニケーションを次の目標にしています。"
+  },
+  "NotFlix": {
+    "vi": "NotFlix",
+    "en": "NotFlix",
+    "ja": "NotFlix"
+  },
+  "Xem phim & kết nối cộng đồng": {
+    "vi": "Xem phim & kết nối cộng đồng",
+    "en": "Film streaming & community",
+    "ja": "映画視聴とコミュニティ"
+  },
+  "Web application": {
+    "vi": "Ứng dụng web",
+    "en": "Web application",
+    "ja": "Webアプリ"
+  },
+  "Website giải trí kết hợp khám phá phim, trình phát video và các tương tác xã hội. Từ tìm một bộ phim đến trò chuyện với bạn bè, trải nghiệm được xây dựng trong cùng một nền tảng.": {
+    "vi": "Website giải trí kết hợp khám phá phim, trình phát video và các tương tác xã hội. Từ tìm một bộ phim đến trò chuyện với bạn bè, trải nghiệm được xây dựng trong cùng một nền tảng.",
+    "en": "An entertainment website combining film discovery, video playback and social features. Users can find a film and chat with friends within one platform.",
+    "ja": "映画の検索、動画再生、交流機能をまとめたエンタメサイト。映画探しから友達との会話まで、一つのサービスで楽しめます。"
+  },
+  "Web fullstack": {
+    "vi": "Web fullstack",
+    "en": "Web fullstack",
+    "ja": "フルスタックWeb開発"
+  },
+  "Đồ án cơ sở": {
+    "vi": "Đồ án cơ sở",
+    "en": "University project",
+    "ja": "大学の課題制作"
+  },
+  "HTML / CSS": {
+    "vi": "HTML / CSS",
+    "en": "HTML / CSS",
+    "ja": "HTML / CSS"
+  },
+  "Express": {
+    "vi": "Express",
+    "en": "Express",
+    "ja": "Express"
+  },
+  "MongoDB": {
+    "vi": "MongoDB",
+    "en": "MongoDB",
+    "ja": "MongoDB"
+  },
+  "Socket.IO": {
+    "vi": "Socket.IO",
+    "en": "Socket.IO",
+    "ja": "Socket.IO"
+  },
+  "Video.js": {
+    "vi": "Video.js",
+    "en": "Video.js",
+    "ja": "Video.js"
+  },
+  "Tìm kiếm, lọc và xem thông tin phim; lưu phim yêu thích.": {
+    "vi": "Tìm kiếm, lọc và xem thông tin phim; lưu phim yêu thích.",
+    "en": "Search, filter and view film details; save favorites.",
+    "ja": "映画の検索、絞り込み、詳細表示、お気に入り保存。"
+  },
+  "Phát video và điều khiển quá trình xem.": {
+    "vi": "Phát video và điều khiển quá trình xem.",
+    "en": "Video playback and viewing controls.",
+    "ja": "動画再生と視聴操作。"
+  },
+  "Tài khoản, kết bạn, bình luận và nhắn tin thời gian thực.": {
+    "vi": "Tài khoản, kết bạn, bình luận và nhắn tin thời gian thực.",
+    "en": "Accounts, friendships, comments and real-time messaging.",
+    "ja": "アカウント、友達機能、コメント、リアルタイムメッセージ。"
+  },
+  "Trang quản trị người dùng, danh sách phim và thống kê.": {
+    "vi": "Trang quản trị người dùng, danh sách phim và thống kê.",
+    "en": "Admin dashboard for users, films and statistics.",
+    "ja": "ユーザー・映画・統計の管理画面。"
+  },
+  "Giao diện HTML/CSS/JavaScript kết nối API Node.js/Express; Socket.IO phục vụ tương tác realtime. Manifest repo có MongoDB/Mongoose và MSSQL, cùng Video.js cho trình phát. Ảnh giao diện được trích từ báo cáo đồ án.": {
+    "vi": "Giao diện HTML/CSS/JavaScript kết nối API Node.js/Express; Socket.IO phục vụ tương tác realtime. Manifest repo có MongoDB/Mongoose và MSSQL, cùng Video.js cho trình phát. Ảnh giao diện được trích từ báo cáo đồ án.",
+    "en": "HTML/CSS/JavaScript frontend with a Node.js/Express API and Socket.IO for real-time interactions. The repository includes MongoDB/Mongoose, MSSQL and Video.js. Screenshots come from the project report.",
+    "ja": "HTML/CSS/JavaScriptのUIからNode.js/Express APIに接続し、Socket.IOでリアルタイム通信を行います。MongoDB/Mongoose、MSSQL、Video.jsを使用。画像は課題レポートからの抜粋です。"
+  },
+  "ShoppeFood": {
+    "vi": "ShoppeFood",
+    "en": "ShoppeFood",
+    "ja": "ShoppeFood"
+  },
+  "Hệ sinh thái đặt món & giao đồ ăn": {
+    "vi": "Hệ sinh thái đặt món & giao đồ ăn",
+    "en": "Food ordering & delivery ecosystem",
+    "ja": "フード注文・配達の仕組み"
+  },
+  "Mobile & backend": {
+    "vi": "Di động & backend",
+    "en": "Mobile & backend",
+    "ja": "モバイルとバックエンド"
+  },
+  "Ứng dụng đặt món với luồng khám phá nhà hàng, chọn món, giỏ hàng và quản lý đơn. Phần khách hàng kết nối backend riêng, bổ sung nhắn tin và thông báo thời gian thực.": {
+    "vi": "Ứng dụng đặt món với luồng khám phá nhà hàng, chọn món, giỏ hàng và quản lý đơn. Phần khách hàng kết nối backend riêng, bổ sung nhắn tin và thông báo thời gian thực.",
+    "en": "A food-ordering app covering restaurant discovery, menu selection, cart updates and order management. The customer app connects to a dedicated backend with real-time chat and notifications.",
+    "ja": "店舗検索、メニュー選択、カート更新、注文管理を行うフード注文アプリ。専用バックエンドと接続し、リアルタイムチャットと通知にも対応します。"
+  },
+  "Mobile & API": {
+    "vi": "Di động & API",
+    "en": "Mobile & API",
+    "ja": "モバイルとAPI"
+  },
+  "Đang phát triển": {
+    "vi": "Đang phát triển",
+    "en": "In development",
+    "ja": "開発中"
+  },
+  "React Native": {
+    "vi": "React Native",
+    "en": "React Native",
+    "ja": "React Native"
+  },
+  "Cloudinary": {
+    "vi": "Cloudinary",
+    "en": "Cloudinary",
+    "ja": "Cloudinary"
+  },
+  "Duyệt nhà hàng, xem thực đơn, tùy chọn món và cập nhật giỏ hàng.": {
+    "vi": "Duyệt nhà hàng, xem thực đơn, tùy chọn món và cập nhật giỏ hàng.",
+    "en": "Browse restaurants, view menus, customize items and update the cart.",
+    "ja": "店舗・メニューの閲覧、商品オプションの選択、カート更新。"
+  },
+  "Đăng ký, xác thực tài khoản, quản lý hồ sơ và món yêu thích.": {
+    "vi": "Đăng ký, xác thực tài khoản, quản lý hồ sơ và món yêu thích.",
+    "en": "Registration, account verification, profiles and favorites.",
+    "ja": "登録、アカウント認証、プロフィール、お気に入り。"
+  },
+  "Đặt món, xem đơn hàng và trao đổi qua tin nhắn realtime.": {
+    "vi": "Đặt món, xem đơn hàng và trao đổi qua tin nhắn realtime.",
+    "en": "Place and view orders, with real-time messaging.",
+    "ja": "注文と注文履歴、リアルタイムメッセージ。"
+  },
+  "Backend có JWT, upload ảnh Cloudinary, email và tích hợp Gemini.": {
+    "vi": "Backend có JWT, upload ảnh Cloudinary, email và tích hợp Gemini.",
+    "en": "Backend with JWT, Cloudinary uploads, email and Gemini integration.",
+    "ja": "JWT、Cloudinary画像アップロード、メール、Gemini連携のバックエンド。"
+  },
+  "ShoppeFood_FE dùng React Native/Expo, Expo Router và Axios. ShoppeFood_BE dùng Express/TypeScript, Mongoose/MongoDB và Socket.IO. Báo cáo Food App còn giới thiệu luồng tài xế và nhà hàng; ảnh trong thư viện phản ánh phiên bản trong báo cáo.": {
+    "vi": "ShoppeFood_FE dùng React Native/Expo, Expo Router và Axios. ShoppeFood_BE dùng Express/TypeScript, Mongoose/MongoDB và Socket.IO. Báo cáo Food App còn giới thiệu luồng tài xế và nhà hàng; ảnh trong thư viện phản ánh phiên bản trong báo cáo.",
+    "en": "ShoppeFood_FE uses React Native/Expo, Expo Router and Axios. ShoppeFood_BE uses Express/TypeScript, Mongoose/MongoDB and Socket.IO. The Food App report also covers driver and restaurant flows; gallery images reflect that report version.",
+    "ja": "ShoppeFood_FEはReact Native/Expo、Expo Router、Axiosを使用。ShoppeFood_BEはExpress/TypeScript、Mongoose/MongoDB、Socket.IOを使用します。Food Appレポートには配達員・店舗側の流れも記載され、画像はレポート時点の画面です。"
+  },
+  "Repo ShoppeFood_Res hiện là khung Expo cho ứng dụng nhà hàng; các màn hình bếp và thực đơn bên dưới là ảnh từ báo cáo Food App.": {
+    "vi": "Repo ShoppeFood_Res hiện là khung Expo cho ứng dụng nhà hàng; các màn hình bếp và thực đơn bên dưới là ảnh từ báo cáo Food App.",
+    "en": "ShoppeFood_Res currently contains an Expo starter for the restaurant app. Kitchen and menu screenshots are taken from the Food App report.",
+    "ja": "ShoppeFood_Resは現在、店舗アプリ用のExpoひな形です。厨房とメニュー管理の画像はFood Appレポートから引用しています。"
+  },
+  "Nightwave": {
+    "vi": "Nightwave",
+    "en": "Nightwave",
+    "ja": "Nightwave"
+  },
+  "Ứng dụng nghe nhạc trên Android": {
+    "vi": "Ứng dụng nghe nhạc trên Android",
+    "en": "Android music player",
+    "ja": "Android音楽プレーヤー"
+  },
+  "Mobile application": {
+    "vi": "Ứng dụng di động",
+    "en": "Mobile application",
+    "ja": "モバイルアプリ"
+  },
+  "Trình nghe nhạc lấy cảm hứng từ Spotify, kết nối catalog thật qua backend nhạc riêng. Giao diện gồm trang chủ, tìm kiếm, thư viện, mini-player và trình phát toàn màn hình.": {
+    "vi": "Trình nghe nhạc lấy cảm hứng từ Spotify, kết nối catalog thật qua backend nhạc riêng. Giao diện gồm trang chủ, tìm kiếm, thư viện, mini-player và trình phát toàn màn hình.",
+    "en": "A Spotify-inspired music player connected to a real catalog through a dedicated music backend. Includes home, search, library, mini-player and full-screen playback.",
+    "ja": "Spotifyに着想を得た音楽プレーヤー。専用バックエンドの実際のカタログに接続し、ホーム、検索、ライブラリ、ミニプレーヤー、全画面再生を備えています。"
+  },
+  "React Native app": {
+    "vi": "Ứng dụng React Native",
+    "en": "React Native app",
+    "ja": "React Nativeアプリ"
+  },
+  "Có bản build Android": {
+    "vi": "Có bản build Android",
+    "en": "Android build available",
+    "ja": "Androidビルドあり"
+  },
+  "expo-audio": {
+    "vi": "expo-audio",
+    "en": "expo-audio",
+    "ja": "expo-audio"
+  },
+  "Zustand": {
+    "vi": "Zustand",
+    "en": "Zustand",
+    "ja": "Zustand"
+  },
+  "AsyncStorage": {
+    "vi": "AsyncStorage",
+    "en": "AsyncStorage",
+    "ja": "AsyncStorage"
+  },
+  "Tìm bài hát, khám phá playlist và xem lịch sử nghe.": {
+    "vi": "Tìm bài hát, khám phá playlist và xem lịch sử nghe.",
+    "en": "Search songs, explore playlists and view listening history.",
+    "ja": "楽曲検索、プレイリストの閲覧、再生履歴。"
+  },
+  "Điều khiển phát nhạc, hàng đợi, shuffle, repeat và lời bài hát.": {
+    "vi": "Điều khiển phát nhạc, hàng đợi, shuffle, repeat và lời bài hát.",
+    "en": "Playback controls, queue, shuffle, repeat and lyrics.",
+    "ja": "再生操作、キュー、シャッフル、リピート、歌詞。"
+  },
+  "Lưu yêu thích, playlist và lịch sử cục bộ.": {
+    "vi": "Lưu yêu thích, playlist và lịch sử cục bộ.",
+    "en": "Locally saved favorites, playlists and history.",
+    "ja": "お気に入り、プレイリスト、履歴の端末保存。"
+  },
+  "Đổi địa chỉ máy chủ nhạc ngay trong thư viện.": {
+    "vi": "Đổi địa chỉ máy chủ nhạc ngay trong thư viện.",
+    "en": "Change the music server address in the library.",
+    "ja": "ライブラリ画面で音楽サーバーのアドレスを変更。"
+  },
+  "Ứng dụng Expo sử dụng expo-audio cho playback, Zustand/AsyncStorage để lưu thư viện và hàng đợi. Backend mp3-api được giữ dưới dạng submodule. Playlist cá nhân lưu trên thiết bị; chưa có đồng bộ tài khoản hoặc tải nhạc offline.": {
+    "vi": "Ứng dụng Expo sử dụng expo-audio cho playback, Zustand/AsyncStorage để lưu thư viện và hàng đợi. Backend mp3-api được giữ dưới dạng submodule. Playlist cá nhân lưu trên thiết bị; chưa có đồng bộ tài khoản hoặc tải nhạc offline.",
+    "en": "Expo app with expo-audio for playback and Zustand/AsyncStorage for the library and queue. The mp3-api backend is a submodule. Personal playlists stay on the device; account sync and offline downloads are not available.",
+    "ja": "expo-audioで再生し、Zustand/AsyncStorageでライブラリとキューを保存します。mp3-apiはサブモジュールです。プレイリストは端末内に保存され、アカウント同期やオフラインダウンロードは未対応です。"
+  },
+  "Ảnh chụp từ ứng dụng thực tế; ảnh trình phát ghi nhận một lần backend hết thời gian phản hồi. Khả năng phát nhạc phụ thuộc máy chủ nhạc đang chạy.": {
+    "vi": "Ảnh chụp từ ứng dụng thực tế; ảnh trình phát ghi nhận một lần backend hết thời gian phản hồi. Khả năng phát nhạc phụ thuộc máy chủ nhạc đang chạy.",
+    "en": "Screenshots are from the actual app; the player image shows a backend timeout. Playback requires the music server to be running.",
+    "ja": "実際のアプリ画面です。再生画面にはバックエンドのタイムアウトが表示されています。音楽再生には音楽サーバーの起動が必要です。"
+  },
+  "Giao Điểm": {
+    "vi": "Giao Điểm",
+    "en": "Giao Điểm",
+    "ja": "Giao Điểm"
+  },
+  "Nền tảng mạng xã hội": {
+    "vi": "Nền tảng mạng xã hội",
+    "en": "Social networking platform",
+    "ja": "ソーシャルネットワーク"
+  },
+  "Fullstack web": {
+    "vi": "Web fullstack",
+    "en": "Fullstack web",
+    "ja": "フルスタックWeb"
+  },
+  "Nền tảng mạng xã hội với hồ sơ, kết nối bạn bè, bảng tin, bài viết và Messenger. Dự án tổ chức theo monorepo, tách ứng dụng web, API và các package dùng chung.": {
+    "vi": "Nền tảng mạng xã hội với hồ sơ, kết nối bạn bè, bảng tin, bài viết và Messenger. Dự án tổ chức theo monorepo, tách ứng dụng web, API và các package dùng chung.",
+    "en": "A social platform with profiles, friendships, feeds, posts and Messenger. A monorepo separates the web app, API and shared packages.",
+    "ja": "プロフィール、友達、フィード、投稿、Messengerを備えたSNS。モノレポでWeb、API、共通パッケージを分離しています。"
+  },
+  "Web & API": {
+    "vi": "Web & API",
+    "en": "Web & API",
+    "ja": "WebとAPI"
+  },
+  "Next.js": {
+    "vi": "Next.js",
+    "en": "Next.js",
+    "ja": "Next.js"
+  },
+  "React": {
+    "vi": "React",
+    "en": "React",
+    "ja": "React"
+  },
+  "PostgreSQL": {
+    "vi": "PostgreSQL",
+    "en": "PostgreSQL",
+    "ja": "PostgreSQL"
+  },
+  "Prisma": {
+    "vi": "Prisma",
+    "en": "Prisma",
+    "ja": "Prisma"
+  },
+  "Redis": {
+    "vi": "Redis",
+    "en": "Redis",
+    "ja": "Redis"
+  },
+  "BullMQ": {
+    "vi": "BullMQ",
+    "en": "BullMQ",
+    "ja": "BullMQ"
+  },
+  "Hồ sơ, kết bạn, theo dõi và bảng tin theo nhiều chế độ.": {
+    "vi": "Hồ sơ, kết bạn, theo dõi và bảng tin theo nhiều chế độ.",
+    "en": "Profiles, friendships, follows and multiple feed views.",
+    "ja": "プロフィール、友達、フォロー、複数のフィード表示。"
+  },
+  "Bài viết, cảm xúc, bình luận, tìm kiếm và thông báo in-app.": {
+    "vi": "Bài viết, cảm xúc, bình luận, tìm kiếm và thông báo in-app.",
+    "en": "Posts, reactions, comments, search and in-app notifications.",
+    "ja": "投稿、リアクション、コメント、検索、アプリ内通知。"
+  },
+  "Messenger cá nhân/nhóm và tích hợp cuộc gọi WebRTC.": {
+    "vi": "Messenger cá nhân/nhóm và tích hợp cuộc gọi WebRTC.",
+    "en": "Direct/group messaging and WebRTC call integration.",
+    "ja": "個別・グループメッセージとWebRTC通話連携。"
+  },
+  "Stories 24 giờ, Reels HLS và xử lý media qua FFmpeg.": {
+    "vi": "Stories 24 giờ, Reels HLS và xử lý media qua FFmpeg.",
+    "en": "24-hour Stories, HLS Reels and FFmpeg media processing.",
+    "ja": "24時間のストーリーズ、HLSリール、FFmpegメディア処理。"
+  },
+  "Web Next.js kết nối REST API NestJS, PostgreSQL/Prisma làm nguồn dữ liệu chính. Redis/BullMQ xử lý tác vụ nền, Socket.IO đồng bộ realtime; media dùng Cloudinary hoặc MinIO. SocialAI là service nghiên cứu riêng, chưa tích hợp vào luồng sản phẩm; mobile thuộc giai đoạn tiếp theo.": {
+    "vi": "Web Next.js kết nối REST API NestJS, PostgreSQL/Prisma làm nguồn dữ liệu chính. Redis/BullMQ xử lý tác vụ nền, Socket.IO đồng bộ realtime; media dùng Cloudinary hoặc MinIO. SocialAI là service nghiên cứu riêng, chưa tích hợp vào luồng sản phẩm; mobile thuộc giai đoạn tiếp theo.",
+    "en": "Next.js web client and NestJS REST API with PostgreSQL/Prisma as the main data store. Redis/BullMQ handle background jobs; Socket.IO provides real-time updates. Media uses Cloudinary or MinIO. SocialAI is a separate research service, not connected to the product; mobile is a later phase.",
+    "ja": "Next.jsとNestJS REST APIを使用し、PostgreSQL/Prismaに主要データを保存します。Redis/BullMQでバックグラウンド処理、Socket.IOでリアルタイム同期、CloudinaryまたはMinIOでメディアを管理します。SocialAIは独立した研究用サービスで、製品には未接続です。モバイルは今後の段階です。"
+  },
+  "Huevi": {
+    "vi": "Huevi",
+    "en": "Huevi",
+    "ja": "Huevi"
+  },
+  "Chỉnh ảnh & chia sẻ màu sắc": {
+    "vi": "Chỉnh ảnh & chia sẻ màu sắc",
+    "en": "Photo editing & color sharing",
+    "ja": "写真編集と色の共有"
+  },
+  "Mobile & image processing": {
+    "vi": "Di động & xử lý ảnh",
+    "en": "Mobile & image processing",
+    "ja": "モバイルと画像処理"
+  },
+  "Ứng dụng kết hợp chỉnh sửa ảnh, khám phá phong cách màu và chia sẻ nội dung trong cộng đồng. Người dùng có thể lấy bảng màu từ ảnh và áp dụng màu tham chiếu cho ảnh của mình.": {
+    "vi": "Ứng dụng kết hợp chỉnh sửa ảnh, khám phá phong cách màu và chia sẻ nội dung trong cộng đồng. Người dùng có thể lấy bảng màu từ ảnh và áp dụng màu tham chiếu cho ảnh của mình.",
+    "en": "An app combining photo editing, color style discovery and community sharing. Users can extract palettes from photos and transfer reference colors onto their own images.",
+    "ja": "写真編集、色のスタイル探し、コミュニティ共有を組み合わせたアプリ。写真からパレットを抽出し、参照画像の色を自分の写真へ適用できます。"
+  },
+  "Mobile & services": {
+    "vi": "Di động & dịch vụ",
+    "en": "Mobile & services",
+    "ja": "モバイルとサービス"
+  },
+  "Python": {
+    "vi": "Python",
+    "en": "Python",
+    "ja": "Python"
+  },
+  "FastAPI": {
+    "vi": "FastAPI",
+    "en": "FastAPI",
+    "ja": "FastAPI"
+  },
+  "Chỉnh ảnh qua PhotoLab và lấy màu HEX/RGB từ ảnh.": {
+    "vi": "Chỉnh ảnh qua PhotoLab và lấy màu HEX/RGB từ ảnh.",
+    "en": "PhotoLab editing with HEX/RGB sampling from images.",
+    "ja": "PhotoLabでの写真編集とHEX/RGBの色抽出。"
+  },
+  "Trích xuất bảng màu và chia sẻ phong cách màu.": {
+    "vi": "Trích xuất bảng màu và chia sẻ phong cách màu.",
+    "en": "Extract palettes and share color styles.",
+    "ja": "パレット抽出と色のスタイル共有。"
+  },
+  "Chuyển màu theo ảnh tham chiếu với mức cường độ tùy chỉnh.": {
+    "vi": "Chuyển màu theo ảnh tham chiếu với mức cường độ tùy chỉnh.",
+    "en": "Reference-based color transfer with adjustable intensity.",
+    "ja": "参照画像による色転送と強度調整。"
+  },
+  "API cộng đồng, tài khoản và lưu trữ ảnh riêng tư tương thích S3.": {
+    "vi": "API cộng đồng, tài khoản và lưu trữ ảnh riêng tư tương thích S3.",
+    "en": "Community API, accounts and private S3-compatible image storage.",
+    "ja": "コミュニティAPI、アカウント、S3互換の非公開画像保存。"
+  },
+  "Expo là client, NestJS/PostgreSQL phục vụ API cộng đồng. FastAPI bọc Gradia để xử lý chuyển màu bằng CPU, với các phương pháp Reinhard, Forgy, Sliced Wasserstein và Kantorovich.": {
+    "vi": "Expo là client, NestJS/PostgreSQL phục vụ API cộng đồng. FastAPI bọc Gradia để xử lý chuyển màu bằng CPU, với các phương pháp Reinhard, Forgy, Sliced Wasserstein và Kantorovich.",
+    "en": "Expo client with NestJS/PostgreSQL for the community API. FastAPI wraps Gradia for CPU color transfer using Reinhard, Forgy, Sliced Wasserstein and Kantorovich methods.",
+    "ja": "ExpoクライアントとNestJS/PostgreSQLのコミュニティAPIで構成します。FastAPIからGradiaを呼び出し、CPU上でReinhard、Forgy、Sliced Wasserstein、Kantorovich方式の色転送を実行します。"
+  },
+  "Sử dụng editor PhotoLab và engine Gradia; giữ thông tin giấy phép MIT của các dự án gốc.": {
+    "vi": "Sử dụng editor PhotoLab và engine Gradia; giữ thông tin giấy phép MIT của các dự án gốc.",
+    "en": "Uses PhotoLab and Gradia, retaining the original projects' MIT license notices.",
+    "ja": "PhotoLabとGradiaを使用し、元プロジェクトのMITライセンス表記を保持しています。"
+  },
+  "Watcher": {
+    "vi": "Watcher",
+    "en": "Watcher",
+    "ja": "Watcher"
+  },
+  "Theo dõi an ninh & tên miền giả mạo": {
+    "vi": "Theo dõi an ninh & tên miền giả mạo",
+    "en": "Security & lookalike domain monitoring",
+    "ja": "セキュリティと偽装ドメイン監視"
+  },
+  "Linux & security": {
+    "vi": "Linux & bảo mật",
+    "en": "Linux & security",
+    "ja": "Linuxとセキュリティ"
+  },
+  "Bản triển khai và mở rộng Watcher trên Ubuntu để theo dõi nguồn tin an ninh, báo cáo phishing và tên miền nghi giả mạo. Dashboard hỗ trợ quét theo yêu cầu và điều phối các worker.": {
+    "vi": "Bản triển khai và mở rộng Watcher trên Ubuntu để theo dõi nguồn tin an ninh, báo cáo phishing và tên miền nghi giả mạo. Dashboard hỗ trợ quét theo yêu cầu và điều phối các worker.",
+    "en": "A deployment and extension of Watcher on Ubuntu for security feeds, phishing reports and suspicious domains. Its dashboard supports on-demand scans and worker coordination.",
+    "ja": "Ubuntu上でWatcherを展開・拡張し、セキュリティ情報、フィッシング報告、偽装の疑いがあるドメインを監視します。手動スキャンとワーカー管理にも対応します。"
+  },
+  "Linux & system integration": {
+    "vi": "Linux & tích hợp hệ thống",
+    "en": "Linux & system integration",
+    "ja": "Linuxとシステム連携"
+  },
+  "Triển khai trên Ubuntu": {
+    "vi": "Triển khai trên Ubuntu",
+    "en": "Deployed on Ubuntu",
+    "ja": "Ubuntu上で展開"
+  },
+  "Django": {
+    "vi": "Django",
+    "en": "Django",
+    "ja": "Django"
+  },
+  "MySQL": {
+    "vi": "MySQL",
+    "en": "MySQL",
+    "ja": "MySQL"
+  },
+  "SQLite": {
+    "vi": "SQLite",
+    "en": "SQLite",
+    "ja": "SQLite"
+  },
+  "dnstwist": {
+    "vi": "dnstwist",
+    "en": "dnstwist",
+    "ja": "dnstwist"
+  },
+  "Tailscale": {
+    "vi": "Tailscale",
+    "en": "Tailscale",
+    "ja": "Tailscale"
+  },
+  "Telegram": {
+    "vi": "Telegram",
+    "en": "Telegram",
+    "ja": "Telegram"
+  },
+  "Giao diện tiếng Việt, tiếng Anh và chế độ song ngữ.": {
+    "vi": "Giao diện tiếng Việt, tiếng Anh và chế độ song ngữ.",
+    "en": "Vietnamese, English and bilingual interfaces.",
+    "ja": "ベトナム語、英語、二言語併記のUI。"
+  },
+  "Thu thập RSS, báo cáo phishing và quét dnstwist.": {
+    "vi": "Thu thập RSS, báo cáo phishing và quét dnstwist.",
+    "en": "RSS collection, phishing reports and dnstwist scans.",
+    "ja": "RSS収集、フィッシング報告、dnstwistスキャン。"
+  },
+  "Điều phối worker; lưu kết quả SQLite khi mất kết nối để gửi bù.": {
+    "vi": "Điều phối worker; lưu kết quả SQLite khi mất kết nối để gửi bù.",
+    "en": "Worker coordination with SQLite buffering while offline and later synchronization.",
+    "ja": "ワーカー管理、切断中のSQLite保存、再接続後の同期。"
+  },
+  "Menu Telegram hỗ trợ quản lý và kích hoạt quét.": {
+    "vi": "Menu Telegram hỗ trợ quản lý và kích hoạt quét.",
+    "en": "Telegram menus for management and scan activation.",
+    "ja": "Telegramメニューによる管理とスキャン起動。"
+  },
+  "Máy chủ lưu dữ liệu tập trung MySQL; worker tiếp tục quét từ cấu hình lưu cục bộ và gửi lại kết quả khi có mạng. Tài liệu repo mô tả điều phối năm máy qua Tailscale.": {
+    "vi": "Máy chủ lưu dữ liệu tập trung MySQL; worker tiếp tục quét từ cấu hình lưu cục bộ và gửi lại kết quả khi có mạng. Tài liệu repo mô tả điều phối năm máy qua Tailscale.",
+    "en": "The server stores centralized data in MySQL. Workers scan cached configurations and resend results after reconnecting. The repository documents a five-machine cluster over Tailscale.",
+    "ja": "サーバーはMySQLにデータを集約します。ワーカーは保存済み設定でスキャンを継続し、再接続後に結果を送信します。Tailscaleによる5台構成の手順も記載されています。"
+  },
+  "Phát triển từ thalesgroup-cert/Watcher; giữ giấy phép và thông tin tác giả gốc.": {
+    "vi": "Phát triển từ thalesgroup-cert/Watcher; giữ giấy phép và thông tin tác giả gốc.",
+    "en": "Based on thalesgroup-cert/Watcher, retaining its license and author credits.",
+    "ja": "thalesgroup-cert/Watcherをベースとし、ライセンスと原作者の表記を保持しています。"
+  },
+  "Raspberry Pi AI": {
+    "vi": "Raspberry Pi AI",
+    "en": "Raspberry Pi AI",
+    "ja": "Raspberry Pi AI"
+  },
+  "Chatbot giọng nói trên thiết bị nhúng": {
+    "vi": "Chatbot giọng nói trên thiết bị nhúng",
+    "en": "Voice chatbot on embedded hardware",
+    "ja": "組み込み機器の音声チャットボット"
+  },
+  "Hardware & AI": {
+    "vi": "Phần cứng & AI",
+    "en": "Hardware & AI",
+    "ja": "ハードウェアとAI"
+  },
+  "Dự án chatbot giọng nói trên Raspberry Pi: nhấn nút, nói và nhận phản hồi bằng âm thanh. Kết hợp phần mềm AI với màn hình, microphone và loa của Whisplay HAT.": {
+    "vi": "Dự án chatbot giọng nói trên Raspberry Pi: nhấn nút, nói và nhận phản hồi bằng âm thanh. Kết hợp phần mềm AI với màn hình, microphone và loa của Whisplay HAT.",
+    "en": "A Raspberry Pi voice chatbot: press a button, speak and receive an audio reply. AI software connects with the Whisplay HAT display, microphone and speaker.",
+    "ja": "Raspberry Piの音声チャットボット。ボタンを押して話すと音声で返答します。AIソフトウェアをWhisplay HATの画面、マイク、スピーカーと連携させます。"
+  },
+  "IoT & AI integration": {
+    "vi": "IoT & tích hợp AI",
+    "en": "IoT & AI integration",
+    "ja": "IoTとAI連携"
+  },
+  "Dự án tích hợp mã nguồn mở": {
+    "vi": "Dự án tích hợp mã nguồn mở",
+    "en": "Open-source integration project",
+    "ja": "オープンソース連携プロジェクト"
+  },
+  "Speech-to-text": {
+    "vi": "Nhận dạng giọng nói",
+    "en": "Speech-to-text",
+    "ja": "音声認識"
+  },
+  "Text-to-speech": {
+    "vi": "Tổng hợp giọng nói",
+    "en": "Text-to-speech",
+    "ja": "音声合成"
+  },
+  "Thu âm và tương tác hội thoại thông qua nút bấm.": {
+    "vi": "Thu âm và tương tác hội thoại thông qua nút bấm.",
+    "en": "Button-controlled recording and voice conversations.",
+    "ja": "ボタン操作での録音と音声対話。"
+  },
+  "Kết nối pipeline nhận dạng giọng nói, mô hình ngôn ngữ và tổng hợp giọng nói.": {
+    "vi": "Kết nối pipeline nhận dạng giọng nói, mô hình ngôn ngữ và tổng hợp giọng nói.",
+    "en": "A pipeline combining speech recognition, language models and speech synthesis.",
+    "ja": "音声認識、言語モデル、音声合成のパイプライン連携。"
+  },
+  "Hiển thị thông tin trên LCD và phát phản hồi qua loa.": {
+    "vi": "Hiển thị thông tin trên LCD và phát phản hồi qua loa.",
+    "en": "LCD information display and audio replies through the speaker.",
+    "ja": "LCDへの情報表示とスピーカーによる応答。"
+  },
+  "Script cấu hình, build và khởi động dịch vụ trên Raspberry Pi.": {
+    "vi": "Script cấu hình, build và khởi động dịch vụ trên Raspberry Pi.",
+    "en": "Configuration, build and service startup scripts for Raspberry Pi.",
+    "ja": "Raspberry Pi向けの設定、ビルド、サービス起動スクリプト。"
+  },
+  "README mô tả Raspberry Pi Zero 2W/5 với PiSugar Whisplay HAT và pin PiSugar. Hệ thống kết hợp TypeScript/Node.js và Python, có cấu hình nhiều nhà cung cấp AI; khả năng offline phụ thuộc phần cứng và mô hình.": {
+    "vi": "README mô tả Raspberry Pi Zero 2W/5 với PiSugar Whisplay HAT và pin PiSugar. Hệ thống kết hợp TypeScript/Node.js và Python, có cấu hình nhiều nhà cung cấp AI; khả năng offline phụ thuộc phần cứng và mô hình.",
+    "en": "The README describes Raspberry Pi Zero 2W/5 with PiSugar Whisplay HAT and battery. TypeScript/Node.js and Python support multiple AI providers; offline capability depends on hardware and models.",
+    "ja": "READMEではRaspberry Pi Zero 2W/5、PiSugar Whisplay HAT、PiSugarバッテリーを紹介しています。TypeScript/Node.jsとPythonで複数のAIプロバイダーに対応し、オフライン動作は機器とモデルに依存します。"
+  },
+  "Dựa trên PiSugar/whisplay-ai-chatbot (GPL-3.0). Repo hiện giữ README upstream; chưa có đủ thông tin để xác định riêng các thay đổi cá nhân.": {
+    "vi": "Dựa trên PiSugar/whisplay-ai-chatbot (GPL-3.0). Repo hiện giữ README upstream; chưa có đủ thông tin để xác định riêng các thay đổi cá nhân.",
+    "en": "Based on PiSugar/whisplay-ai-chatbot (GPL-3.0). The repository retains the upstream README; individual contributions cannot yet be distinguished from the available information.",
+    "ja": "PiSugar/whisplay-ai-chatbot（GPL-3.0）をベースにしています。READMEは上流版を保持しており、現在の情報だけでは独自の変更箇所を特定できません。"
+  },
+  "Trang chủ NotFlix": {
+    "vi": "Trang chủ NotFlix",
+    "en": "NotFlix home",
+    "ja": "NotFlixホーム"
+  },
+  "Danh sách và bộ lọc phim": {
+    "vi": "Danh sách và bộ lọc phim",
+    "en": "Film list and filters",
+    "ja": "映画一覧と絞り込み"
+  },
+  "Chi tiết phim": {
+    "vi": "Chi tiết phim",
+    "en": "Film details",
+    "ja": "映画の詳細"
+  },
+  "Trình xem phim": {
+    "vi": "Trình xem phim",
+    "en": "Video player",
+    "ja": "動画プレーヤー"
+  },
+  "Nhắn tin thời gian thực": {
+    "vi": "Nhắn tin thời gian thực",
+    "en": "Real-time messaging",
+    "ja": "リアルタイムメッセージ"
+  },
+  "Bảng điều khiển quản trị": {
+    "vi": "Bảng điều khiển quản trị",
+    "en": "Admin dashboard",
+    "ja": "管理ダッシュボード"
+  },
+  "Trang chủ và khám phá món ăn": {
+    "vi": "Trang chủ và khám phá món ăn",
+    "en": "Home and food discovery",
+    "ja": "ホームと料理の検索"
+  },
+  "Chi tiết nhà hàng và thực đơn": {
+    "vi": "Chi tiết nhà hàng và thực đơn",
+    "en": "Restaurant details and menu",
+    "ja": "店舗の詳細とメニュー"
+  },
+  "Thêm món vào giỏ hàng": {
+    "vi": "Thêm món vào giỏ hàng",
+    "en": "Add items to cart",
+    "ja": "カートに追加"
+  },
+  "Cập nhật giỏ hàng": {
+    "vi": "Cập nhật giỏ hàng",
+    "en": "Update cart",
+    "ja": "カートを更新"
+  },
+  "Tài khoản người dùng": {
+    "vi": "Tài khoản người dùng",
+    "en": "User account",
+    "ja": "ユーザーアカウント"
+  },
+  "Xử lý đơn tại nhà hàng": {
+    "vi": "Xử lý đơn tại nhà hàng",
+    "en": "Restaurant order processing",
+    "ja": "店舗の注文処理"
+  },
+  "Quản lý thực đơn": {
+    "vi": "Quản lý thực đơn",
+    "en": "Menu management",
+    "ja": "メニュー管理"
+  },
+  "Trang chủ và bài hát gần đây": {
+    "vi": "Trang chủ và bài hát gần đây",
+    "en": "Home and recently played songs",
+    "ja": "ホームと最近再生した曲"
+  },
+  "Tìm kiếm và khám phá âm nhạc": {
+    "vi": "Tìm kiếm và khám phá âm nhạc",
+    "en": "Search and music discovery",
+    "ja": "検索と音楽の発見"
+  },
+  "Thư viện và cấu hình máy chủ nhạc": {
+    "vi": "Thư viện và cấu hình máy chủ nhạc",
+    "en": "Library and music server settings",
+    "ja": "ライブラリと音楽サーバー設定"
+  },
+  "Trình phát nhạc": {
+    "vi": "Trình phát nhạc",
+    "en": "Music player",
+    "ja": "音楽プレーヤー"
+  },
+  "Ngôn ngữ": {
+    "vi": "Ngôn ngữ",
+    "en": "Language",
+    "ja": "言語"
+  },
+  "Tạm dừng xoay tự động": {
+    "vi": "Tạm dừng xoay tự động",
+    "en": "Pause auto-rotation",
+    "ja": "自動回転を一時停止"
+  },
+  "Bật xoay tự động": {
+    "vi": "Bật xoay tự động",
+    "en": "Start auto-rotation",
+    "ja": "自動回転を開始"
+  },
+  "Pause auto-rotation": {
+    "vi": "Tạm dừng xoay tự động",
+    "en": "Pause auto-rotation",
+    "ja": "自動回転を一時停止"
+  },
+  "Play auto-rotation": {
+    "vi": "Bật xoay tự động",
+    "en": "Start auto-rotation",
+    "ja": "自動回転を開始"
+  },
+  "Bật âm thanh hiệu ứng (Web Audio)": {
+    "vi": "Bật âm thanh hiệu ứng",
+    "en": "Enable sound effects",
+    "ja": "効果音をオン"
+  },
+  "Tắt âm thanh": {
+    "vi": "Tắt âm thanh",
+    "en": "Mute sound",
+    "ja": "サウンドをオフ"
+  },
+  "Enable sound effects": {
+    "vi": "Bật âm thanh hiệu ứng",
+    "en": "Enable sound effects",
+    "ja": "効果音をオン"
+  },
+  "Disable sound effects": {
+    "vi": "Tắt âm thanh hiệu ứng",
+    "en": "Disable sound effects",
+    "ja": "効果音をオフ"
+  },
+  "AUDIO ON": {
+    "vi": "ÂM THANH BẬT",
+    "en": "AUDIO ON",
+    "ja": "サウンド ON"
+  },
+  "MUTED": {
+    "vi": "ĐÃ TẮT TIẾNG",
+    "en": "MUTED",
+    "ja": "ミュート"
+  },
+  "Xem demo & chi tiết": {
+    "vi": "Xem demo & chi tiết",
+    "en": "View demo & details",
+    "ja": "デモと詳細を見る"
+  },
+  "Tìm hiểu dự án": {
+    "vi": "Tìm hiểu dự án",
+    "en": "Explore project",
+    "ja": "プロジェクトの詳細"
+  },
+  "Exploring Area": {
+    "vi": "Đang khám phá",
+    "en": "Exploring Area",
+    "ja": "探究中の分野"
+  },
+  "Core Technology": {
+    "vi": "Công nghệ cốt lõi",
+    "en": "Core Technology",
+    "ja": "主要技術"
+  },
+  "Ảnh demo {project}": {
+    "vi": "Ảnh demo {project}",
+    "en": "{project} demo gallery",
+    "ja": "{project}のデモ画像"
+  },
+  "Xem ảnh demo {project}": {
+    "vi": "Xem ảnh demo {project}",
+    "en": "View {project} demo images",
+    "ja": "{project}のデモ画像を見る"
+  },
+  "Xem ảnh {number}: {caption}": {
+    "vi": "Xem ảnh {number}: {caption}",
+    "en": "View image {number}: {caption}",
+    "ja": "画像{number}を表示：{caption}"
+  },
+  "Mã nguồn NotFlix": {
+    "vi": "Mã nguồn NotFlix",
+    "en": "NotFlix source code",
+    "ja": "NotFlix ソースコード"
+  },
+  "Ứng dụng khách hàng": {
+    "vi": "Ứng dụng khách hàng",
+    "en": "Customer app",
+    "ja": "顧客向けアプリ"
+  },
+  "Backend API": {
+    "vi": "Backend API",
+    "en": "Backend API",
+    "ja": "バックエンドAPI"
+  },
+  "Ứng dụng nhà hàng": {
+    "vi": "Ứng dụng nhà hàng",
+    "en": "Restaurant app",
+    "ja": "店舗向けアプリ"
+  },
+  "Mã nguồn Nightwave": {
+    "vi": "Mã nguồn Nightwave",
+    "en": "Nightwave source code",
+    "ja": "Nightwave ソースコード"
+  },
+  "Mã nguồn Giao Điểm": {
+    "vi": "Mã nguồn Giao Điểm",
+    "en": "Giao Điểm source code",
+    "ja": "Giao Điểm ソースコード"
+  },
+  "Mã nguồn Huevi": {
+    "vi": "Mã nguồn Huevi",
+    "en": "Huevi source code",
+    "ja": "Huevi ソースコード"
+  },
+  "Mã nguồn & tài liệu Watcher": {
+    "vi": "Mã nguồn & tài liệu Watcher",
+    "en": "Watcher code & documentation",
+    "ja": "Watcher ソースコードと資料"
+  },
+  "Mã nguồn Raspberry Pi AI": {
+    "vi": "Mã nguồn Raspberry Pi AI",
+    "en": "Raspberry Pi AI source code",
+    "ja": "Raspberry Pi AI ソースコード"
+  },
+  "frontend & mobile": {
+    "vi": "Giao diện & di động",
+    "en": "Frontend & mobile",
+    "ja": "フロントエンド・モバイル"
+  },
+  "Portfolio | Trần Văn Gia Bảo": {
+    "vi": "Portfolio | Trần Văn Gia Bảo",
+    "en": "Portfolio | Trần Văn Gia Bảo",
+    "ja": "ポートフォリオ | Trần Văn Gia Bảo"
+  },
+  "Portfolio của Trần Văn Gia Bảo — sinh viên CNTT VKU, phát triển web, ứng dụng di động và IoT.": {
+    "vi": "Portfolio của Trần Văn Gia Bảo — sinh viên CNTT VKU, phát triển web, ứng dụng di động và IoT.",
+    "en": "Portfolio of Trần Văn Gia Bảo — VKU IT student exploring web, mobile apps and IoT.",
+    "ja": "Trần Văn Gia Bảoのポートフォリオ。VKUの情報技術専攻の学生として、Web、モバイルアプリ、IoTを探究しています。"
+  },
+  "Đến nội dung chính": {
+    "vi": "Đến nội dung chính",
+    "en": "Skip to content",
+    "ja": "本文へ移動"
+  },
+  "Điều hướng chính": {
+    "vi": "Điều hướng chính",
+    "en": "Main navigation",
+    "ja": "メインナビゲーション"
+  },
+  "Xin chào, tôi là": {
+    "vi": "Xin chào, tôi là",
+    "en": "Hello, I’m",
+    "ja": "こんにちは、"
+  },
+  "Lập trình viên phần mềm.": {
+    "vi": "Lập trình viên phần mềm.",
+    "en": "Software developer.",
+    "ja": "ソフトウェア開発者です。"
+  },
+  "Sinh viên CNTT tại VKU. Tôi xây dựng website, ứng dụng di động và khám phá cách phần mềm kết nối với thế giới thực.": {
+    "vi": "Sinh viên CNTT tại VKU. Tôi xây dựng website, ứng dụng di động và khám phá cách phần mềm kết nối với thế giới thực.",
+    "en": "An IT student at VKU. I build websites, mobile apps, and explore how software connects with the world around us.",
+    "ja": "VKUで情報技術を学んでいます。Webサイトやモバイルアプリを開発し、ソフトウェアと現実世界のつながりを探究しています。"
+  },
+  "Khám phá các sản phẩm của tôi": {
+    "vi": "Khám phá các sản phẩm của tôi",
+    "en": "Explore my work",
+    "ja": "制作物を見る"
+  },
+  "Từ ý tưởng đến sản phẩm": {
+    "vi": "Từ ý tưởng đến sản phẩm",
+    "en": "From ideas to working products",
+    "ja": "アイデアを、動くものへ"
+  },
+  "Web, mobile & những điều đang khám phá": {
+    "vi": "Web, mobile & những điều đang khám phá",
+    "en": "Web, mobile & things I’m exploring",
+    "ja": "Web、モバイル、そして探究の先へ"
+  },
+  "Học. Xây dựng. Tiếp tục khám phá.": {
+    "vi": "Học. Xây dựng. Tiếp tục khám phá.",
+    "en": "Learn. Build. Keep exploring.",
+    "ja": "学ぶ。つくる。探究を続ける。"
+  },
+  "Tò mò về công nghệ. Nghiêm túc với từng sản phẩm.": {
+    "vi": "Tò mò về công nghệ. Nghiêm túc với từng sản phẩm.",
+    "en": "Curious about technology. Committed to the craft.",
+    "ja": "技術への好奇心を、ものづくりの力に。"
+  },
+  "Đang theo học": {
+    "vi": "Đang theo học",
+    "en": "Currently studying at",
+    "ja": "在学中"
+  },
+  "Tập trung vào": {
+    "vi": "Tập trung vào",
+    "en": "Focused on",
+    "ja": "取り組む分野"
+  },
+  "Cùng trao đổi ý tưởng": {
+    "vi": "Cùng trao đổi ý tưởng",
+    "en": "Let’s exchange ideas",
+    "ja": "アイデアを話しましょう"
+  },
+  "Công cụ tôi sử dụng.": {
+    "vi": "Công cụ tôi sử dụng.",
+    "en": "The tools behind my work.",
+    "ja": "制作を支える技術。"
+  },
+  "Nền tảng vững, luôn học thêm. Những công nghệ tôi sử dụng để đưa ý tưởng thành ứng dụng.": {
+    "vi": "Nền tảng vững, luôn học thêm. Những công nghệ tôi sử dụng để đưa ý tưởng thành ứng dụng.",
+    "en": "Building on the fundamentals, always learning. The technologies I use to turn ideas into applications.",
+    "ja": "基礎を大切に、学びを続けています。アイデアをアプリにするために使う技術を紹介します。"
+  },
+  "Lọc theo công nghệ": {
+    "vi": "Lọc theo công nghệ",
+    "en": "Filter technologies",
+    "ja": "技術を絞り込む"
+  },
+  "Học qua những thử thách.": {
+    "vi": "Học qua những thử thách.",
+    "en": "Learning through challenges.",
+    "ja": "挑戦の中で学ぶ。"
+  },
+  "Một phần hành trình ở VKU: làm việc cùng đồng đội, thử nghiệm và giải quyết những bài toán mới.": {
+    "vi": "Một phần hành trình ở VKU: làm việc cùng đồng đội, thử nghiệm và giải quyết những bài toán mới.",
+    "en": "Part of my journey at VKU: working with teammates, experimenting, and solving new problems.",
+    "ja": "VKUでの歩み。仲間と協力し、試行錯誤を重ね、新しい課題に取り組んでいます。"
+  },
+  "Thêm một ngôn ngữ. Thêm một góc nhìn.": {
+    "vi": "Thêm một ngôn ngữ. Thêm một góc nhìn.",
+    "en": "Another language. A new perspective.",
+    "ja": "もう一つの言語から、新しい視点へ。"
+  },
+  "Cùng tạo nên điều tiếp theo.": {
+    "vi": "Cùng tạo nên điều tiếp theo.",
+    "en": "Let’s build what comes next.",
+    "ja": "次のものづくりを、一緒に。"
+  },
+  "Bạn đang tìm một thực tập sinh, có dự án muốn trao đổi, hay chỉ muốn chào một tiếng? Hãy kết nối với tôi.": {
+    "vi": "Bạn đang tìm một thực tập sinh, có dự án muốn trao đổi, hay chỉ muốn chào một tiếng? Hãy kết nối với tôi.",
+    "en": "Looking for an intern, have a project in mind, or just want to say hello? I’d love to hear from you.",
+    "ja": "インターンをお探しの方、プロジェクトのご相談、お気軽なご挨拶も。ぜひご連絡ください。"
+  },
+  "Gửi email": {
+    "vi": "Gửi email",
+    "en": "Send an email",
+    "ja": "メールを送る"
+  },
+  "Không thể sao chép. Bạn có thể bấm vào địa chỉ email để liên hệ.": {
+    "vi": "Không thể sao chép. Bạn có thể bấm vào địa chỉ email để liên hệ.",
+    "en": "Could not copy. You can click the email address to get in touch.",
+    "ja": "コピーできませんでした。メールアドレスを押してご連絡いただけます。"
+  },
+  "Portfolio cá nhân": {
+    "vi": "Portfolio cá nhân",
+    "en": "Developer portfolio",
+    "ja": "開発者ポートフォリオ"
+  },
+  "Web & Mobile": {
+    "vi": "Web & Di động",
+    "en": "Web & Mobile",
+    "ja": "Web・モバイル"
+  },
+  "Chuyển sang giao diện sáng": {
+    "vi": "Chuyển sang giao diện sáng",
+    "en": "Switch to light theme",
+    "ja": "ライトテーマに切り替え"
+  },
+  "Chuyển sang giao diện tối": {
+    "vi": "Chuyển sang giao diện tối",
+    "en": "Switch to dark theme",
+    "ja": "ダークテーマに切り替え"
+  }
+}

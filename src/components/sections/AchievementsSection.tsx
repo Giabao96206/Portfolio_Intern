@@ -1,3 +1,4 @@
+import { useLanguage } from '../../i18n/language';
 import React from 'react';
 import { SectionHeader } from '../common/SectionHeader';
 import { portfolioData } from '../../data/portfolioData';
@@ -5,6 +6,8 @@ import { Trophy, ImagePlus, CheckCircle2 } from 'lucide-react';
 import { soundFX } from '../../utils/soundEffects';
 
 export const AchievementsSection: React.FC = () => {
+  const { t } = useLanguage();
+
   const { achievements } = portfolioData;
 
   return (
@@ -16,7 +19,7 @@ export const AchievementsSection: React.FC = () => {
         <SectionHeader
           number="04"
           badge="Activities & Challenges"
-          title="Competitions & Journey"
+          title={t("Competitions & Journey")}
           description="Quá trình tham gia các sân chơi công nghệ nhằm cọ xát thực tế, thử thách bản thân dưới áp lực thời gian và rèn luyện kỹ năng giải quyết vấn đề."
         />
 
@@ -36,15 +39,15 @@ export const AchievementsSection: React.FC = () => {
                       className="font-heading text-4xl sm:text-5xl font-extrabold"
                       style={{ color: item.badgeColor }}
                     >
-                      {item.year}
+                      {t(item.year)}
                     </span>
                     <div className="h-8 w-[1px] bg-white/20" />
                     <div>
                       <span className="block text-xs font-mono text-zinc-400 uppercase">
-                        {item.category}
+                        {t(item.category)}
                       </span>
                       <span className="inline-block text-[10px] font-mono px-2 py-0.5 rounded-full bg-white/5 border border-white/10 text-cyan-300">
-                        {item.status}
+                        {t(item.status)}
                       </span>
                     </div>
                   </div>
@@ -62,12 +65,12 @@ export const AchievementsSection: React.FC = () => {
 
                 {/* Competition Title */}
                 <h3 className="font-heading text-2xl font-bold text-white mb-3 group-hover:text-cyan-300 transition-colors">
-                  {item.title}
+                  {t(item.title)}
                 </h3>
 
                 {/* Description */}
                 <p className="text-sm text-zinc-300 leading-relaxed mb-6">
-                  {item.description}
+                  {t(item.description)}
                 </p>
 
                 {/* Highlights */}
@@ -78,7 +81,7 @@ export const AchievementsSection: React.FC = () => {
                         className="w-4 h-4 shrink-0 mt-0.5"
                         style={{ color: item.badgeColor }}
                       />
-                      <span>{point}</span>
+                      <span>{t(point)}</span>
                     </div>
                   ))}
                 </div>
@@ -90,16 +93,12 @@ export const AchievementsSection: React.FC = () => {
                       <ImagePlus className="w-4 h-4" />
                     </div>
                     <div>
-                      <div className="text-xs font-mono text-zinc-300">
-                        Photo & Certificate Slot
-                      </div>
-                      <div className="text-[11px] text-zinc-500">{item.note}</div>
+                      <div className="text-xs font-mono text-zinc-300">{t(" Photo & Certificate Slot ")}</div>
+                      <div className="text-[11px] text-zinc-500">{t(item.note)}</div>
                     </div>
                   </div>
 
-                  <span className="text-[10px] font-mono uppercase px-2.5 py-1 rounded-full bg-white/5 text-zinc-400 border border-white/10">
-                    Placeholder
-                  </span>
+                  <span className="text-[10px] font-mono uppercase px-2.5 py-1 rounded-full bg-white/5 text-zinc-400 border border-white/10">{t(" Placeholder ")}</span>
                 </div>
               </div>
             );

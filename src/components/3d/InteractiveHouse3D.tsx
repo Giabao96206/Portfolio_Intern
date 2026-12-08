@@ -1,3 +1,4 @@
+import { useLanguage } from '../../i18n/language';
 import React, { useState, useRef, Suspense } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
 import { OrbitControls, PerspectiveCamera } from '@react-three/drei';
@@ -77,6 +78,8 @@ interface InteractiveHouse3DProps {
 }
 
 export const InteractiveHouse3D: React.FC<InteractiveHouse3DProps> = ({ onNavigateSection }) => {
+  const { t } = useLanguage();
+
   const [currentView, setCurrentView] = useState<ViewpointKey>('overview');
   const [isAutoRotate, setIsAutoRotate] = useState<boolean>(true);
   const [activeHotspot, setActiveHotspot] = useState<string | null>(null);
@@ -119,10 +122,8 @@ export const InteractiveHouse3D: React.FC<InteractiveHouse3DProps> = ({ onNaviga
           <div className="w-14 h-14 rounded-2xl bg-cyan-500/10 border border-cyan-500/30 mx-auto flex items-center justify-center mb-4">
             <Compass className="w-6 h-6 text-cyan-400" />
           </div>
-          <h3 className="font-heading text-lg font-bold text-white mb-2">3D Architectural Sanctuary</h3>
-          <p className="text-sm text-zinc-400 max-w-sm mx-auto">
-            WebGL is not supported or hardware acceleration is disabled. Enjoy the interactive portfolio content below!
-          </p>
+          <h3 className="font-heading text-lg font-bold text-white mb-2">{t("3D Architectural Sanctuary")}</h3>
+          <p className="text-sm text-zinc-400 max-w-sm mx-auto">{t(" WebGL is not supported or hardware acceleration is disabled. Enjoy the interactive portfolio content below! ")}</p>
         </div>
       </div>
     );
@@ -204,7 +205,7 @@ export const InteractiveHouse3D: React.FC<InteractiveHouse3DProps> = ({ onNaviga
               }`}
             >
               <Icon className="w-3.5 h-3.5" />
-              <span className="hidden sm:inline">{view.label}</span>
+              <span className="hidden sm:inline">{t(view.label)}</span>
             </button>
           );
         })}
@@ -217,8 +218,8 @@ export const InteractiveHouse3D: React.FC<InteractiveHouse3DProps> = ({ onNaviga
           type="button"
           onClick={toggleAutoRotate}
           onMouseEnter={() => soundFX.playHover()}
-          title={isAutoRotate ? 'Tạm dừng xoay tự động' : 'Bật xoay tự động'}
-          aria-label={isAutoRotate ? 'Pause auto-rotation' : 'Play auto-rotation'}
+          title={t(isAutoRotate ? 'Tạm dừng xoay tự động' : 'Bật xoay tự động')}
+          aria-label={t(isAutoRotate ? 'Pause auto-rotation' : 'Play auto-rotation')}
           className={`p-2 rounded-lg text-xs transition-all border ${
             isAutoRotate
               ? 'bg-cyan-500/15 text-cyan-300 border-cyan-500/40'
@@ -233,12 +234,12 @@ export const InteractiveHouse3D: React.FC<InteractiveHouse3DProps> = ({ onNaviga
           type="button"
           onClick={handleResetCamera}
           onMouseEnter={() => soundFX.playHover()}
-          title="Reset góc nhìn mặc định"
-          aria-label="Reset default view"
+          title={t("Reset góc nhìn mặc định")}
+          aria-label={t("Reset default view")}
           className="p-2 rounded-lg text-xs text-zinc-400 hover:text-white border border-transparent hover:bg-white/5 transition-all flex items-center gap-1"
         >
           <RotateCcw className="w-4 h-4" />
-          <span className="hidden sm:inline font-mono text-[11px]">RESET</span>
+          <span className="hidden sm:inline font-mono text-[11px]">{t("RESET")}</span>
         </button>
       </div>
 
@@ -246,7 +247,7 @@ export const InteractiveHouse3D: React.FC<InteractiveHouse3DProps> = ({ onNaviga
       <div className="absolute bottom-4 left-1/2 -translate-x-1/2 z-10 pointer-events-none">
         <div className="px-4 py-2 rounded-full bg-[#08090d]/85 backdrop-blur-md border border-white/10 shadow-lg flex items-center gap-2.5 text-[11px] font-mono text-zinc-400">
           <Eye className="w-3.5 h-3.5 text-cyan-400 animate-pulse" />
-          <span>DRAG TO ROTATE 360° · PINCH/SCROLL TO ZOOM · CLICK PINS TO EXPLORE</span>
+          <span>{t("DRAG TO ROTATE 360° · PINCH/SCROLL TO ZOOM · CLICK PINS TO EXPLORE")}</span>
         </div>
       </div>
     </div>

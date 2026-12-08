@@ -1,0 +1,110 @@
+{
+  "movie": [
+    {
+      "src": "/public/projects/movie/01.webp",
+      "alt": "Trang chủ NotFlix",
+      "width": 1387,
+      "height": 714
+    },
+    {
+      "src": "/public/projects/movie/02.webp",
+      "alt": "Danh sách và bộ lọc phim",
+      "width": 1385,
+      "height": 676
+    },
+    {
+      "src": "/public/projects/movie/03.webp",
+      "alt": "Chi tiết phim",
+      "width": 1383,
+      "height": 670
+    },
+    {
+      "src": "/public/projects/movie/04.webp",
+      "alt": "Trình xem phim",
+      "width": 1385,
+      "height": 674
+    },
+    {
+      "src": "/public/projects/movie/05.webp",
+      "alt": "Nhắn tin thời gian thực",
+      "width": 1385,
+      "height": 681
+    },
+    {
+      "src": "/public/projects/movie/06.webp",
+      "alt": "Bảng điều khiển quản trị",
+      "width": 1800,
+      "height": 895
+    }
+  ],
+  "food": [
+    {
+      "src": "/public/projects/food/01.webp",
+      "alt": "Trang chủ và khám phá món ăn",
+      "width": 598,
+      "height": 1329
+    },
+    {
+      "src": "/public/projects/food/02.webp",
+      "alt": "Chi tiết nhà hàng và thực đơn",
+      "width": 566,
+      "height": 1257
+    },
+    {
+      "src": "/public/projects/food/03.webp",
+      "alt": "Thêm món vào giỏ hàng",
+      "width": 699,
+      "height": 1554
+    },
+    {
+      "src": "/public/projects/food/04.webp",
+      "alt": "Cập nhật giỏ hàng",
+      "width": 677,
+      "height": 1505
+    },
+    {
+      "src": "/public/projects/food/05.webp",
+      "alt": "Tài khoản người dùng",
+      "width": 990,
+      "height": 2200
+    },
+    {
+      "src": "/public/projects/food/06.webp",
+      "alt": "Xử lý đơn tại nhà hàng",
+      "width": 990,
+      "height": 2200
+    },
+    {
+      "src": "/public/projects/food/07.webp",
+      "alt": "Quản lý thực đơn",
+      "width": 990,
+      "height": 2200
+    }
+  ],
+  "music": [
+    {
+      "src": "/public/projects/music/01.webp",
+      "alt": "Trang chủ và bài hát gần đây",
+      "width": 990,
+      "height": 2200
+    },
+    {
+      "src": "/public/projects/music/02.webp",
+      "alt": "Tìm kiếm và khám phá âm nhạc",
+      "width": 990,
+      "height": 2200
+    },
+    {
+      "src": "/public/projects/music/03.webp",
+      "alt": "Thư viện và cấu hình máy chủ nhạc",
+      "width": 990,
+      "height": 2200
+    },
+    {
+      "src": "/public/projects/music/04.webp",
+      "alt": "Trình phát nhạc",
+      "width": 990,
+      "height": 2200
+    }
+  ]
+}

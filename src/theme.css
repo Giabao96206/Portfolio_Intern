@@ -1,0 +1,50 @@
+.theme-switcher{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:44px;height:44px;border:1px solid #ffffff20;border-radius:10px;background:#ffffff08;color:#e4e4e7;cursor:pointer;transition:background .2s,color .2s}
+.theme-switcher:hover{background:#ffffff16;color:#67e8f9}
+@media(max-width:640px){.site-header .identity-name{display:none}.site-header .nav-contact{display:none}}
+html[data-theme=light],html[data-theme=light] body{background:#f7f9fc;color:#18243d}
+html[data-theme=light] [class~="bg-[#08090d]"],html[data-theme=light] [class~="bg-[#06070a]"]{background:#f7f9fc}
+html[data-theme=light] .site-header{--ink:#18243d;--muted:#596981;--line:#dfe5ef;background:#f7f9fc;color:#18243d;color-scheme:light}
+html[data-theme=light] .site-header .language-switcher select option{background:#f7f9fc;color:#18243d}
+html[data-theme=light] .site-header .desktop-nav a[aria-current]{color:#3158db}
+html[data-theme=light] .site-header .desktop-nav a::after{background:#3158db}
+html[data-theme=light] .site-header .icon-button,html[data-theme=light] .theme-switcher{border-color:#dfe5ef;background:white;color:#3158db}
+html[data-theme=light] .theme-switcher:hover{background:#e7edfb}
+html[data-theme=light] .glass-panel,html[data-theme=light] .glass-panel-glow{background:#fffffff0;border-color:#dce4f0;box-shadow:0 8px 30px #22375e08}
+html[data-theme=light] [class~="text-white"],html[data-theme=light] [class~="text-slate-100"]{color:#18243d}
+html[data-theme=light] [class*="text-zinc-"],html[data-theme=light] [class*="text-slate-300"]{color:#596981}
+html[data-theme=light] [class*="text-cyan-"],html[data-theme=light] [class*="text-blue-"]{color:#2456ae}
+html[data-theme=light] [class*="text-purple-"],html[data-theme=light] [class*="text-violet-"]{color:#7840b3}
+html[data-theme=light] [class*="text-emerald-"]{color:#217258}
+html[data-theme=light] [class*="text-amber-"]{color:#98651a}
+html[data-theme=light] [class*="border-white/"]{border-color:#dce3ef}
+html[data-theme=light] [class~="bg-white/5"],html[data-theme=light] [class~="bg-white/10"],html[data-theme=light] [class~="bg-white/[0.02]"],html[data-theme=light] [class~="bg-white/[0.03]"]{background:#eaf0f880}
+html[data-theme=light] [class*="bg-[#0f"],html[data-theme=light] [class*="bg-[#09"],html[data-theme=light] [class*="bg-[#0a"]{background:#edf2f9}
+html[data-theme=light] .text-gradient-cyan{background:linear-gradient(135deg,#18243d,#2456ae);background-clip:text;-webkit-background-clip:text}
+html[data-theme=light] .cyber-grid{background-image:linear-gradient(to right,#3158db05 1px,transparent 1px),linear-gradient(to bottom,#3158db05 1px,transparent 1px)}
+html[data-theme=light] .hero-work .work-bottom{color:#596981}
+html[data-theme=light] input,html[data-theme=light] textarea{color:#18243d}
+html[data-theme=light] input::placeholder,html[data-theme=light] textarea::placeholder{color:#6b7890}
+html[data-theme=light] .project-collection-summary{color:#596981;border-color:#dfe5ef}
+html[data-theme=light] .project-card{background:white;border-color:#dce4f0}
+html[data-theme=light] .project-card h3,html[data-theme=light] .project-dialog h3,html[data-theme=light] .project-dialog-content h4{color:#18243d}
+html[data-theme=light] .project-eyebrow{color:#3158db}
+html[data-theme=light] .project-status,html[data-theme=light] .project-tags span{color:#516583;border-color:#dfe5ef;background:#f1f5fb}
+html[data-theme=light] .project-subtitle,html[data-theme=light] .project-dialog-intro{color:#283e61}
+html[data-theme=light] .project-description,html[data-theme=light] .project-feature-list,html[data-theme=light] .project-dialog-content,html[data-theme=light] .project-note{color:#596981}
+html[data-theme=light] .project-card-actions button,html[data-theme=light] .project-card-actions a,html[data-theme=light] .project-repositories a{color:#2456ae;background:#edf2fd;border-color:#d6e1f3}
+html[data-theme=light] .project-related-links a{color:#516583}
+html[data-theme=light] .project-cover{background:#e7edf6;border-color:#dfe5ef}
+html[data-theme=light] .project-cover-label{color:#516583}
+html[data-theme=light] .project-dialog{background:#f7f9fc;border-color:#dce4f0;color:#18243d}
+html[data-theme=light] .project-dialog-header{background:white;border-color:#dfe5ef}
+html[data-theme=light] .project-gallery{background:#eaf0f8}
+html[data-theme=light] .project-gallery-toolbar p{color:#596981}
+html[data-theme=light] .project-gallery-toolbar span{color:#18243d}
+html[data-theme=light] .project-icon-button{color:#3158db;background:white;border-color:#d6e0ee}
+html[data-theme=light] .project-icon-button:hover{background:#e7edfb}
+html[data-theme=light] .project-thumbnails button{background:#fff9}
+html[data-theme=light] .project-thumbnails button[aria-pressed=true]{border-color:#3158db;background:#e1e9fc}
+html[data-theme=light] .project-repositories{border-color:#dfe5ef}
+html[data-theme=light] :focus-visible{outline-color:#3158db}
+html[data-theme=light] ::-webkit-scrollbar-track{background:#f7f9fc}
+html[data-theme=light] ::-webkit-scrollbar-thumb{background:#aab8cf}

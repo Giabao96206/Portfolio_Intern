@@ -1,3 +1,4 @@
+import { useLanguage } from '../../i18n/language';
 import React from 'react';
 import { soundFX } from '../../utils/soundEffects';
 
@@ -12,6 +13,8 @@ export const QuickNavDock: React.FC<QuickNavDockProps> = ({
   onNavigateSection,
   scrollProgress,
 }) => {
+  const { t } = useLanguage();
+
   const sections = [
     { id: 'hero', label: '00 HERO' },
     { id: 'about', label: '01 ABOUT' },
@@ -55,7 +58,7 @@ export const QuickNavDock: React.FC<QuickNavDockProps> = ({
                   : 'text-zinc-500 opacity-0 translate-x-2 group-hover:opacity-100 group-hover:translate-x-0'
               }`}
             >
-              {sec.label}
+              {t(sec.label)}
             </span>
 
             {/* Indicator Dot */}

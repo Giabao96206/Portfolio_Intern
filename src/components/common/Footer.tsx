@@ -1,9 +1,12 @@
+import { useLanguage } from '../../i18n/language';
 import React from 'react';
 import { ArrowUp, Terminal } from 'lucide-react';
 import { portfolioData } from '../../data/portfolioData';
 import { soundFX } from '../../utils/soundEffects';
 
 export const Footer: React.FC = () => {
+  const { t } = useLanguage();
+
   const { personal } = portfolioData;
 
   const scrollToTop = () => {
@@ -21,25 +24,22 @@ export const Footer: React.FC = () => {
               <Terminal className="w-4 h-4 text-cyan-400" />
             </div>
             <div>
-              <div className="font-heading font-bold text-white text-sm tracking-wider">
-                VKU CREATIVE DEVELOPER
-              </div>
+              <div className="font-heading font-bold text-white text-sm tracking-wider">{t(" VKU CREATIVE DEVELOPER ")}</div>
               <div className="text-[11px] font-mono text-zinc-500">
-                {personal.universityShort} · {personal.yearOfStudy} · 2026
-              </div>
+                {t(personal.universityShort)}{t(" · ")}{t(personal.yearOfStudy)}{t(" · 2026 ")}</div>
             </div>
           </div>
 
           {/* Tech stack badge */}
           <div className="text-xs font-mono text-zinc-500 flex items-center gap-1.5">
-            <span>BUILT WITH</span>
-            <span className="text-cyan-400">REACT 19</span>
-            <span>·</span>
-            <span className="text-purple-400">THREE.JS</span>
-            <span>·</span>
-            <span className="text-emerald-400">GSAP</span>
-            <span>·</span>
-            <span className="text-amber-400">TAILWIND</span>
+            <span>{t("BUILT WITH")}</span>
+            <span className="text-cyan-400">{t("REACT 19")}</span>
+            <span>{t("·")}</span>
+            <span className="text-purple-400">{t("THREE.JS")}</span>
+            <span>{t("·")}</span>
+            <span className="text-emerald-400">{t("GSAP")}</span>
+            <span>{t("·")}</span>
+            <span className="text-amber-400">{t("TAILWIND")}</span>
           </div>
 
           {/* Back to top button */}
@@ -49,18 +49,16 @@ export const Footer: React.FC = () => {
             onMouseEnter={() => soundFX.playHover()}
             className="px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-mono text-zinc-300 hover:text-white transition-all flex items-center gap-2 cursor-pointer group"
           >
-            <span>BACK TO TOP</span>
+            <span>{t("BACK TO TOP")}</span>
             <ArrowUp className="w-3.5 h-3.5 group-hover:-translate-y-0.5 transition-transform text-cyan-400" />
           </button>
         </div>
 
         {/* Bottom copyright line */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-zinc-500">
-          <div>
-            © {new Date().getFullYear()} {personal.displayName} · All rights reserved.
-          </div>
+          <div>{t(" © ")}{t(new Date().getFullYear())} {t(personal.displayName)}{t(" · All rights reserved. ")}</div>
           <div className="flex items-center gap-1">
-            <span>Crafted with passion for interactive 3D digital experiences</span>
+            <span>{t("Crafted with passion for interactive 3D digital experiences")}</span>
           </div>
         </div>
       </div>

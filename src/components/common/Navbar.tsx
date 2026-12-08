@@ -1,3 +1,5 @@
+import { LanguageSwitcher } from './LanguageSwitcher';
+import { useLanguage } from '../../i18n/language';
 import React, { useState, useEffect } from 'react';
 import { Volume2, VolumeX, Menu, X, ArrowUpRight, Terminal } from 'lucide-react';
 import { soundFX } from '../../utils/soundEffects';
@@ -7,6 +9,8 @@ interface NavbarProps {
 }
 
 export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
+  const { t } = useLanguage();
+
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [isAudioMuted, setIsAudioMuted] = useState(soundFX.isMuted);
@@ -66,18 +70,14 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
             <Terminal className="w-4 h-4 text-cyan-400 group-hover:scale-110 transition-transform" />
           </div>
           <div className="flex flex-col">
-            <span className="font-heading font-bold text-sm tracking-widest uppercase flex items-center gap-2">
-              VKU DEV
-              <span className="inline-block w-2 h-2 rounded-full bg-cyan-400 animate-pulse shadow-[0_0_8px_#00f0ff]" />
+            <span className="font-heading font-bold text-sm tracking-widest uppercase flex items-center gap-2">{t(" VKU DEV ")}<span className="inline-block w-2 h-2 rounded-full bg-cyan-400 animate-pulse shadow-[0_0_8px_#00f0ff]" />
             </span>
-            <span className="text-[10px] text-zinc-400 font-mono tracking-wider">
-              CLASS OF 2026 · IT
-            </span>
+            <span className="text-[10px] text-zinc-400 font-mono tracking-wider">{t(" CLASS OF 2026 · IT ")}</span>
           </div>
         </a>
 
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-1 bg-white/[0.03] backdrop-blur-md px-3 py-1.5 rounded-full border border-white/[0.08]">
+        <nav className="hidden xl:flex items-center gap-1 bg-white/[0.03] backdrop-blur-md px-3 py-1.5 rounded-full border border-white/[0.08]">
           {navLinks.map((link) => {
             const isActive = activeSection === link.href.replace('#', '');
             return (
@@ -95,7 +95,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
                     : 'text-zinc-400 hover:text-white hover:bg-white/5'
                 }`}
               >
-                {link.label}
+                {t(link.label)}
                 {isActive && (
                   <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-3 h-[2px] bg-cyan-400 rounded-full" />
                 )}
@@ -105,14 +105,15 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
         </nav>
 
         {/* Controls & CTA */}
-        <div className="hidden md:flex items-center gap-3">
+        <div className="hidden xl:flex items-center gap-3">
+          <LanguageSwitcher />
           {/* Audio FX Toggle */}
           <button
             type="button"
             onClick={toggleSound}
             onMouseEnter={() => soundFX.playHover()}
-            title={isAudioMuted ? 'Bật âm thanh hiệu ứng (Web Audio)' : 'Tắt âm thanh'}
-            aria-label={isAudioMuted ? 'Enable sound effects' : 'Disable sound effects'}
+            title={t(isAudioMuted ? 'Bật âm thanh hiệu ứng (Web Audio)' : 'Tắt âm thanh')}
+            aria-label={t(isAudioMuted ? 'Enable sound effects' : 'Disable sound effects')}
             className={`p-2 rounded-lg border transition-all duration-200 flex items-center gap-1.5 text-xs font-mono ${
               !isAudioMuted
                 ? 'bg-cyan-500/15 border-cyan-500/40 text-cyan-300 shadow-[0_0_15px_rgba(0,240,255,0.25)]'
@@ -120,7 +121,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
             }`}
           >
             {!isAudioMuted ? <Volume2 className="w-4 h-4 text-cyan-400" /> : <VolumeX className="w-4 h-4" />}
-            <span className="text-[10px] uppercase font-semibold">{!isAudioMuted ? 'AUDIO ON' : 'MUTED'}</span>
+            <span className="text-[10px] uppercase font-semibold">{t(!isAudioMuted ? 'AUDIO ON' : 'MUTED')}</span>
           </button>
 
           {/* Contact CTA */}
@@ -133,17 +134,18 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
             onMouseEnter={() => soundFX.playHover()}
             className="px-4 py-2 rounded-lg bg-gradient-to-r from-cyan-500 to-blue-600 text-black font-semibold text-xs tracking-wider uppercase hover:opacity-95 shadow-[0_0_20px_rgba(0,240,255,0.3)] transition-all flex items-center gap-1.5 group"
           >
-            <span>Let's Talk</span>
+            <span>{t("Let's Talk")}</span>
             <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
           </a>
         </div>
 
         {/* Mobile Menu & Sound Controls */}
-        <div className="flex md:hidden items-center gap-2">
+        <div className="flex xl:hidden items-center gap-2">
+          <LanguageSwitcher />
           <button
             type="button"
             onClick={toggleSound}
-            aria-label="Toggle sound"
+            aria-label={t("Toggle sound")}
             className="p-2 rounded-lg bg-white/5 border border-white/10 text-zinc-300"
           >
             {!isAudioMuted ? <Volume2 className="w-4 h-4 text-cyan-400" /> : <VolumeX className="w-4 h-4 text-zinc-400" />}
@@ -154,7 +156,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
               soundFX.playClick();
               setMobileMenuOpen(!mobileMenuOpen);
             }}
-            aria-label="Toggle navigation menu"
+            aria-label={t("Toggle navigation menu")}
             className="p-2 rounded-lg bg-white/5 border border-white/10 text-zinc-300 hover:text-white"
           >
             {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -164,7 +166,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="md:hidden bg-[#0a0c12]/95 backdrop-blur-2xl border-b border-white/10 px-6 py-6 animate-in slide-in-from-top-4 duration-200">
+        <div className="xl:hidden bg-[#0a0c12]/95 backdrop-blur-2xl border-b border-white/10 px-6 py-6 animate-in slide-in-from-top-4 duration-200">
           <div className="flex flex-col gap-3">
             {navLinks.map((link) => (
               <a
@@ -176,7 +178,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
                 }}
                 className="py-2.5 px-3 rounded-lg text-sm font-medium text-zinc-300 hover:text-cyan-300 hover:bg-white/5 flex items-center justify-between"
               >
-                <span>{link.label}</span>
+                <span>{t(link.label)}</span>
                 <ArrowUpRight className="w-4 h-4 text-zinc-500" />
               </a>
             ))}
@@ -188,9 +190,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
                   handleNavClick('#contact');
                 }}
                 className="w-full py-3 rounded-lg bg-gradient-to-r from-cyan-500 to-blue-600 text-black font-semibold text-center text-xs tracking-wider uppercase"
-              >
-                Let's Build Something
-              </a>
+              >{t(" Let's Build Something ")}</a>
             </div>
           </div>
         </div>

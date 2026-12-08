@@ -1,3 +1,4 @@
+import { useLanguage } from '../../i18n/language';
 import React, { useRef } from 'react';
 import { useFrame } from '@react-three/fiber';
 import { Html } from '@react-three/drei';
@@ -15,6 +16,8 @@ export const FuturisticHouseModel: React.FC<FuturisticHouseModelProps> = ({
   activeHotspot,
   setActiveHotspot,
 }) => {
+  const { t } = useLanguage();
+
   const haloRef = useRef<THREE.Mesh>(null);
   const satelliteRef = useRef<THREE.Group>(null);
   const serverLed1Ref = useRef<THREE.MeshBasicMaterial>(null);
@@ -499,14 +502,10 @@ export const FuturisticHouseModel: React.FC<FuturisticHouseModelProps> = ({
           >
             <div className="px-2.5 py-1 rounded-full bg-[#08090d]/90 border border-cyan-400/60 shadow-[0_0_15px_rgba(0,240,255,0.4)] backdrop-blur-md flex items-center gap-1.5 whitespace-nowrap">
               <span className="w-2 h-2 rounded-full bg-cyan-400 animate-ping" />
-              <span className="text-[11px] font-mono font-bold tracking-wider text-cyan-300">
-                STUDIO WORKSPACE
-              </span>
+              <span className="text-[11px] font-mono font-bold tracking-wider text-cyan-300">{t(" STUDIO WORKSPACE ")}</span>
             </div>
             {activeHotspot === 'about' && (
-              <div className="mt-1 text-[10px] font-sans text-white/90 bg-black/80 px-2 py-0.5 rounded border border-white/20 whitespace-nowrap text-center">
-                Click to explore About Me
-              </div>
+              <div className="mt-1 text-[10px] font-sans text-white/90 bg-black/80 px-2 py-0.5 rounded border border-white/20 whitespace-nowrap text-center">{t(" Click to explore About Me ")}</div>
             )}
           </div>
         </Html>
@@ -547,14 +546,10 @@ export const FuturisticHouseModel: React.FC<FuturisticHouseModelProps> = ({
           >
             <div className="px-2.5 py-1 rounded-full bg-[#08090d]/90 border border-emerald-400/60 shadow-[0_0_15px_rgba(34,197,94,0.4)] backdrop-blur-md flex items-center gap-1.5 whitespace-nowrap">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
-              <span className="text-[11px] font-mono font-bold tracking-wider text-emerald-300">
-                COMPUTE & STACK
-              </span>
+              <span className="text-[11px] font-mono font-bold tracking-wider text-emerald-300">{t(" COMPUTE & STACK ")}</span>
             </div>
             {activeHotspot === 'tech-stack' && (
-              <div className="mt-1 text-[10px] font-sans text-white/90 bg-black/80 px-2 py-0.5 rounded border border-white/20 whitespace-nowrap text-center">
-                Click to explore Tech Stack
-              </div>
+              <div className="mt-1 text-[10px] font-sans text-white/90 bg-black/80 px-2 py-0.5 rounded border border-white/20 whitespace-nowrap text-center">{t(" Click to explore Tech Stack ")}</div>
             )}
           </div>
         </Html>
@@ -595,14 +590,10 @@ export const FuturisticHouseModel: React.FC<FuturisticHouseModelProps> = ({
           >
             <div className="px-2.5 py-1 rounded-full bg-[#08090d]/90 border border-purple-400/60 shadow-[0_0_15px_rgba(168,85,247,0.4)] backdrop-blur-md flex items-center gap-1.5 whitespace-nowrap">
               <span className="w-2 h-2 rounded-full bg-purple-400 animate-ping" />
-              <span className="text-[11px] font-mono font-bold tracking-wider text-purple-300">
-                FLAGSHIP PROJECTS
-              </span>
+              <span className="text-[11px] font-mono font-bold tracking-wider text-purple-300">{t(" FLAGSHIP PROJECTS ")}</span>
             </div>
             {activeHotspot === 'projects' && (
-              <div className="mt-1 text-[10px] font-sans text-white/90 bg-black/80 px-2 py-0.5 rounded border border-white/20 whitespace-nowrap text-center">
-                Click to explore 3 Flagship Projects
-              </div>
+              <div className="mt-1 text-[10px] font-sans text-white/90 bg-black/80 px-2 py-0.5 rounded border border-white/20 whitespace-nowrap text-center">{t(" Click to explore 3 Flagship Projects ")}</div>
             )}
           </div>
         </Html>

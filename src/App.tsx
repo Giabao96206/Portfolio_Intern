@@ -3,7 +3,7 @@ import Lenis from 'lenis';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
-import { Navbar } from './components/common/Navbar';
+import { SiteHeader } from './components/common/SiteHeader';
 import { CustomCursor } from './components/common/CustomCursor';
 import { QuickNavDock } from './components/common/QuickNavDock';
 import { Footer } from './components/common/Footer';
@@ -82,7 +82,7 @@ export function App() {
     const el = document.getElementById(sectionId);
     if (el) {
       if (lenisRef.current) {
-        lenisRef.current.scrollTo(el, { offset: -40, duration: 1.4 });
+        lenisRef.current.scrollTo(el, { offset: -104, duration: 1.4 });
       } else {
         el.scrollIntoView({ behavior: 'smooth' });
       }
@@ -102,10 +102,10 @@ export function App() {
       />
 
       {/* Top Glassmorphic Navbar */}
-      <Navbar activeSection={activeSection} />
+      <SiteHeader activeSection={activeSection} />
 
       {/* Main Content Flow */}
-      <main className="relative z-10">
+      <main id="main" className="relative z-10">
         <HeroSection onNavigateSection={navigateToSection} />
         <AboutSection />
         <TechStackSection />

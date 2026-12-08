@@ -1,3 +1,4 @@
+import { useLanguage } from '../../i18n/language';
 import React, { useState } from 'react';
 import { SectionHeader } from '../common/SectionHeader';
 import { portfolioData } from '../../data/portfolioData';
@@ -37,6 +38,8 @@ const iconMap: Record<string, React.ElementType> = {
 type CategoryFilter = 'all' | 'languages' | 'frontend_mobile' | 'backend' | 'exploring';
 
 export const TechStackSection: React.FC = () => {
+  const { t } = useLanguage();
+
   const [activeCategory, setActiveCategory] = useState<CategoryFilter>('all');
   const [selectedSkill, setSelectedSkill] = useState<SkillItem | null>(null);
   const [copiedCode, setCopiedCode] = useState(false);
@@ -97,7 +100,7 @@ export const TechStackSection: React.FC = () => {
         <SectionHeader
           number="02"
           badge="Ecosystem & Tools"
-          title="The Tech Universe"
+          title={t("The Tech Universe")}
           description="Hệ sinh thái công nghệ được phân nhóm khoa học từ ngôn ngữ cốt lõi, công nghệ web & di động, kiến trúc backend đến các lĩnh vực đang tích cực tìm tòi khám phá."
         />
 
@@ -117,13 +120,13 @@ export const TechStackSection: React.FC = () => {
                     : 'text-zinc-400 hover:text-white hover:bg-white/5 border border-transparent'
                 }`}
               >
-                <span>{tab.label}</span>
+                <span>{t(tab.label)}</span>
                 <span
                   className={`px-1.5 py-0.5 rounded-full text-[10px] ${
                     isActive ? 'bg-cyan-400/30 text-white' : 'bg-white/5 text-zinc-500'
                   }`}
                 >
-                  {tab.count}
+                  {t(tab.count)}
                 </span>
               </button>
             );
@@ -167,27 +170,25 @@ export const TechStackSection: React.FC = () => {
                           : 'bg-white/5 text-zinc-400 border-white/10'
                       }`}
                     >
-                      {skill.badge}
+                      {t(skill.badge)}
                     </span>
                   </div>
 
                   {/* Skill Name */}
                   <h4 className="font-heading text-lg font-bold text-white group-hover:text-cyan-300 transition-colors mb-2">
-                    {skill.name}
+                    {t(skill.name)}
                   </h4>
 
                   {/* Description */}
                   <p className="text-xs text-zinc-400 leading-relaxed mb-4">
-                    {skill.description}
+                    {t(skill.description)}
                   </p>
                 </div>
 
                 {/* Bottom Row: Detail tags & interactive prompt */}
                 <div className="pt-3 border-t border-white/5 flex items-center justify-between text-[11px] font-mono text-zinc-500">
-                  <span>{isExploring ? 'Exploring Area' : 'Core Technology'}</span>
-                  <span className="text-cyan-400 group-hover:underline flex items-center gap-1">
-                    Details
-                    <ExternalLink className="w-3 h-3" />
+                  <span>{t(isExploring ? 'Exploring Area' : 'Core Technology')}</span>
+                  <span className="text-cyan-400 group-hover:underline flex items-center gap-1">{t(" Details ")}<ExternalLink className="w-3 h-3" />
                   </span>
                 </div>
               </div>
@@ -204,10 +205,8 @@ export const TechStackSection: React.FC = () => {
                 type="button"
                 onClick={() => setSelectedSkill(null)}
                 className="absolute top-4 right-4 p-2 rounded-lg bg-white/5 hover:bg-white/10 text-zinc-400 hover:text-white transition-colors cursor-pointer"
-                aria-label="Close modal"
-              >
-                ✕
-              </button>
+                aria-label={t("Close modal")}
+              >{t(" ✕ ")}</button>
 
               {/* Modal Header */}
               <div className="flex items-center gap-4 mb-4">
@@ -218,37 +217,34 @@ export const TechStackSection: React.FC = () => {
                     border: `1px solid ${selectedSkill.color}50`,
                   }}
                 >
-                  {React.createElement(iconMap[selectedSkill.iconName] || Code2, {
+                  {t(React.createElement(iconMap[selectedSkill.iconName] || Code2, {
                     className: 'w-7 h-7',
                     style: { color: selectedSkill.color },
-                  })}
+                  }))}
                 </div>
                 <div>
                   <div className="flex items-center gap-2">
                     <h3 className="font-heading text-2xl font-bold text-white">
-                      {selectedSkill.name}
+                      {t(selectedSkill.name)}
                     </h3>
                     <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-cyan-500/10 text-cyan-300 border border-cyan-500/30">
-                      {selectedSkill.badge}
+                      {t(selectedSkill.badge)}
                     </span>
                   </div>
-                  <span className="text-xs font-mono text-zinc-400 uppercase">
-                    Category: {selectedSkill.category.replace('_', ' & ')}
+                  <span className="text-xs font-mono text-zinc-400 uppercase">{t(" Category: ")}{t(selectedSkill.category.replace('_', ' & '))}
                   </span>
                 </div>
               </div>
 
               {/* Description */}
               <p className="text-sm text-zinc-300 leading-relaxed mb-5">
-                {selectedSkill.description}
+                {t(selectedSkill.description)}
               </p>
 
               {/* Key Competencies / Topics */}
               {selectedSkill.details && (
                 <div className="mb-5">
-                  <h4 className="text-xs font-mono uppercase text-zinc-400 mb-2.5">
-                    // KEY COMPETENCIES & CONCEPTS
-                  </h4>
+                  <h4 className="text-xs font-mono uppercase text-zinc-400 mb-2.5">{t(" // KEY COMPETENCIES & CONCEPTS ")}</h4>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                     {selectedSkill.details.map((detail, idx) => (
                       <div
@@ -256,7 +252,7 @@ export const TechStackSection: React.FC = () => {
                         className="p-2 rounded-lg bg-white/[0.03] border border-white/5 text-xs text-zinc-300 flex items-center gap-2"
                       >
                         <span className="w-1.5 h-1.5 rounded-full bg-cyan-400" />
-                        <span>{detail}</span>
+                        <span>{t(detail)}</span>
                       </div>
                     ))}
                   </div>
@@ -268,9 +264,7 @@ export const TechStackSection: React.FC = () => {
                 <div>
                   <div className="flex items-center justify-between mb-1.5">
                     <span className="text-xs font-mono text-zinc-400 flex items-center gap-1.5">
-                      <Terminal className="w-3.5 h-3.5 text-cyan-400" />
-                      SYNTAX & IMPLEMENTATION PATTERN
-                    </span>
+                      <Terminal className="w-3.5 h-3.5 text-cyan-400" />{t(" SYNTAX & IMPLEMENTATION PATTERN ")}</span>
                     <button
                       type="button"
                       onClick={() => handleCopyCode(selectedSkill.codeSample!)}
@@ -279,12 +273,12 @@ export const TechStackSection: React.FC = () => {
                       {copiedCode ? (
                         <>
                           <Check className="w-3.5 h-3.5 text-emerald-400" />
-                          <span className="text-emerald-400">Copied!</span>
+                          <span className="text-emerald-400">{t("Copied!")}</span>
                         </>
                       ) : (
                         <>
                           <Copy className="w-3.5 h-3.5" />
-                          <span>Copy Snippet</span>
+                          <span>{t("Copy Snippet")}</span>
                         </>
                       )}
                     </button>
